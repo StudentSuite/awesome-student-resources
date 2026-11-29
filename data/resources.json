@@ -848,6 +848,17 @@
     "subsection": "Applications & Resumes"
   },
   {
+    "name": "CareerBldr",
+    "url": "https://careerbldr.com",
+    "description": "Tailor your resume to any job post with AI",
+    "pricing": "paid",
+    "tags": [
+      "paid"
+    ],
+    "section": "University & Career Prep",
+    "subsection": "Applications & Resumes"
+  },
+  {
     "name": "CollegeVine",
     "url": "https://www.collegevine.com",
     "description": "Free peer and expert reviews for your college application essays",
