@@ -969,6 +969,17 @@
     "subsection": "Applications & Resumes"
   },
   {
+    "name": "Land the Lab",
+    "url": "https://landthelab.com",
+    "description": "Practice real AI lab interview questions, by company and round",
+    "pricing": "freemium",
+    "tags": [
+      "freemium"
+    ],
+    "section": "University & Career Prep",
+    "subsection": "Applications & Resumes"
+  },
+  {
     "name": "MonoEd CV Maker",
     "url": "https://cv-maker.monoed.africa/",
     "description": "AI-assisted CV builder for scholarship and job applications across Africa",
