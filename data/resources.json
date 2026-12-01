@@ -1024,6 +1024,17 @@
     "subsection": "Applications & Resumes"
   },
   {
+    "name": "PdfWord",
+    "url": "https://pdfwordtools.pages.dev",
+    "description": "Merge, split, compress, convert, and sign PDFs in the browser",
+    "pricing": "free",
+    "tags": [
+      "free"
+    ],
+    "section": "University & Career Prep",
+    "subsection": "Applications & Resumes"
+  },
+  {
     "name": "PracHub",
     "url": "https://prachub.com/interview-guide",
     "description": "Browse interview guides and questions by company, role, and topic",
