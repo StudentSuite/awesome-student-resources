@@ -376,6 +376,7 @@ Curriculum, planning, record-keeping, and the logistics of learning at home.
 - **[HoSA (Homeschool Association of Japan)](https://homeschool.ne.jp/en/)** - Nonprofit community, resources, and networking for homeschooling families in Japan ![free](https://img.shields.io/badge/free-2489CA?style=flat-square).
 - **[HSLDA](https://hslda.org/legal/)** - US homeschool laws, record-keeping, and testing requirements by state ![free](https://img.shields.io/badge/free-2489CA?style=flat-square).
 - **[HSLDA Canada](https://hslda.ca)** - Canadian home education legal protection and guidance ![free](https://img.shields.io/badge/free-2489CA?style=flat-square).
+- **[Play Color by Number](https://playcolorbynumber.com/)** - Generate printable K-5 math coloring and name tracing worksheets ![free](https://img.shields.io/badge/free-2489CA?style=flat-square).
 - **[Pestalozzi Trust](https://pestalozzi.org)** - South African home education legal defense association and guidance ![free](https://img.shields.io/badge/free-2489CA?style=flat-square).
 - **[Red EnFamilia Colombia](https://redenfamilia.com.co)** - Colombia's national homeschool community and family-education support network ![free](https://img.shields.io/badge/free-2489CA?style=flat-square).
 - **[Swashikshan](https://swashikshan.org)** - India's national network and support association for homeschooling families ![free](https://img.shields.io/badge/free-2489CA?style=flat-square).
