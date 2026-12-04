@@ -2949,6 +2949,18 @@
     "subsection": null
   },
   {
+    "name": "free-llm-api-hub",
+    "url": "https://github.com/pacocartones/free-llm-api-hub",
+    "description": "Find free LLM APIs for projects, with dated sources",
+    "pricing": "free",
+    "tags": [
+      "FOSS",
+      "free"
+    ],
+    "section": "Helpful Repositories",
+    "subsection": null
+  },
+  {
     "name": "free-programming-books",
     "url": "https://github.com/EbookFoundation/free-programming-books",
     "description": "Massive curated list of free programming and computer-science books",
