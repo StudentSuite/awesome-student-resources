@@ -109,6 +109,17 @@
     "section": "Student Discounts & Free Access",
     "subsection": null
   },
+    {
+      "name": "FreeSoftis",
+      "url": "https://freesoftis.com",
+      "description": "Use 659 free online tools and calculators, no sign-up",
+      "pricing": "free",
+      "tags": [
+        "free"
+      ],
+      "section": "Student Discounts & Free Access",
+      "subsection": null
+    },
   {
     "name": "GetYouTubeTranscript",
     "url": "https://getyoutubetranscript.com",
