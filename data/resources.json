@@ -3043,6 +3043,18 @@
     "subsection": null
   },
   {
+    "name": "Whiteboard AI Tutor",
+    "url": "https://github.com/molly554/whiteboard-ai-tutor",
+    "description": "Replay whiteboard explanations and inspect model drawing steps",
+    "pricing": "free",
+    "tags": [
+      "FOSS",
+      "free"
+    ],
+    "section": "Helpful Repositories",
+    "subsection": null
+  },
+  {
     "name": "Ask a Manager",
     "url": "https://www.askamanager.org",
     "description": "Get plain-spoken answers to real workplace and career questions",
