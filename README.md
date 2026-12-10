@@ -207,6 +207,7 @@ What comes after exams: applications, resumes, interviews, and time away from th
 - **[UC Berkeley LinkedIn Guide](https://career.berkeley.edu/prepare-for-success/networking/using-linkedin/)** - Free university career-center guide to building and optimizing a student LinkedIn profile ![free](https://img.shields.io/badge/free-2489CA?style=flat-square).
 - **[UCAS](https://www.ucas.com)** - The official UK application portal for undergraduate degree courses ![free](https://img.shields.io/badge/free-2489CA?style=flat-square).
 - **[UCAS Personal Statement Guide](https://www.ucas.com/applying/applying-to-university/writing-your-personal-statement)** - UCAS's free guide to writing a UK university personal statement ![free](https://img.shields.io/badge/free-2489CA?style=flat-square).
+- **[Unive AI](https://unive.ai)** - AI admissions tutor that reviews a US college application ![paid](https://img.shields.io/badge/paid-D33833?style=flat-square).
 - **[University of Edinburgh LinkedIn Guide](https://careers.ed.ac.uk/cvs-and-applications/creating-a-linkedin-profile)** - Careers-service guide to building a strong student LinkedIn profile ![free](https://img.shields.io/badge/free-2489CA?style=flat-square).
 - **[Yoodli](https://yoodli.ai)** - Free AI coach for interview and communication practice ![freemium](https://img.shields.io/badge/freemium-F5A623?style=flat-square).
 
