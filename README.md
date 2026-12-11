@@ -182,6 +182,7 @@ What comes after exams: applications, resumes, interviews, and time away from th
 - **[Common App](https://www.commonapp.org)** - The official application portal used by 1,000+ colleges ![free](https://img.shields.io/badge/free-2489CA?style=flat-square).
 - **[CUET](https://cuet.nta.nic.in)** - India's official centralized entrance test for university admissions ![free](https://img.shields.io/badge/free-2489CA?style=flat-square).
 - **[CVfy](https://cvfy.dev)** - Turn your resume into a hosted portfolio website ![free](https://img.shields.io/badge/free-2489CA?style=flat-square).
+- **[Doc Tool Shed Résumé Builder](https://doctoolshed.com/resume/)** - Create a résumé for an internship or first job and export it as an editable Word file or PDF without an account ![free](https://img.shields.io/badge/free-2489CA?style=flat-square).
 - **[Docexp](https://docexp.com/category/id-exam)** - Resize exam application photos and signatures to exact pixels and KB ![free](https://img.shields.io/badge/free-2489CA?style=flat-square).
 - **[Europass](https://europass.europa.eu)** - EU's free CV and cover letter builder with skills tools ![free](https://img.shields.io/badge/free-2489CA?style=flat-square).
 - **[Free Teacher Resume Starter](https://templatetitanhq.com/free-tools/teacher-resume/)** - Prepare student teacher applications with an editable Word resume starter ![free](https://img.shields.io/badge/free-2489CA?style=flat-square).
