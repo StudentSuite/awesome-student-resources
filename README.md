@@ -235,6 +235,7 @@ Hackathons, competitions, and the tools to build something worth entering.
 - **[StudyMap Competitions](https://studyymap.com/competitions)** - Crowdsourced calendar of student hackathons and competitions worldwide ![FOSS](https://img.shields.io/badge/FOSS-3DA639?style=flat-square) ![free](https://img.shields.io/badge/free-2489CA?style=flat-square).
 - **[TEKNOFEST](https://www.teknofest.org/en/)** - Turkey's aerospace and technology festival with student rocket, UAV, and AI competitions ![free](https://img.shields.io/badge/free-2489CA?style=flat-square).
 - **[The Case Centre](https://www.thecasecentre.org/caseLearning/competitions)** - Directory of student case and business-plan competitions worldwide ![free](https://img.shields.io/badge/free-2489CA?style=flat-square).
+- **[TrueDraft CAD](https://www.truedraftcad.com)** - Draft 2D/3D floor plans in your browser (DXF/PDF/STL) ![FOSS](https://img.shields.io/badge/FOSS-3DA639?style=flat-square) ![freemium](https://img.shields.io/badge/freemium-F5A623?style=flat-square).
 - **[Unstop](https://unstop.com/hackathons)** - Hackathons, quizzes, and case competitions for students in India ![free](https://img.shields.io/badge/free-2489CA?style=flat-square).
 - **[Zindi](https://zindi.world)** - Run data science challenges for African problems, with prizes ![free](https://img.shields.io/badge/free-2489CA?style=flat-square).
 
