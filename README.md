@@ -11,7 +11,7 @@ A curated list of the best software, tools, textbooks, channels, and resources f
 
 [![License: MIT](https://img.shields.io/badge/License-MIT-yellow.svg)](LICENSE)
 [![PRs Welcome](https://img.shields.io/badge/PRs-welcome-brightgreen.svg)](CONTRIBUTING.md)
-![Resources](https://img.shields.io/badge/resources-385-blue)
+![Resources](https://img.shields.io/badge/resources-386-blue)
 ![Sections](https://img.shields.io/badge/sections-14-purple)
 [![Changelog](https://img.shields.io/badge/changelog-v2.0.0-lightgrey.svg)](CHANGELOG.md)
 
@@ -114,6 +114,7 @@ Legitimate, fee-free places to find money for school.
 - **[FindAPhD](https://www.findaphd.com)** - Free search across PhD studentships, funding, and scholarships worldwide ![free](https://img.shields.io/badge/free-2489CA?style=flat-square).
 - **[Fundación Carolina](https://www.fundacioncarolina.es)** - Spanish government-backed scholarships for Latin American postgraduate students ![free](https://img.shields.io/badge/free-2489CA?style=flat-square).
 - **[Global Korea Scholarship](https://www.studyinkorea.go.kr/en/plan/scholarship.do)** - South Korea's government scholarship covering tuition and living costs for international students ![free](https://img.shields.io/badge/free-2489CA?style=flat-square).
+- **[Insurab](https://insurab.com/scholarship-deadlines-calendar/)** - Free scholarship deadlines calendar and fully-funded coverage data study ![free](https://img.shields.io/badge/free-2489CA?style=flat-square).
 - **[International Scholarships](https://www.internationalscholarships.com)** - Free searchable database of global scholarships for international students ![free](https://img.shields.io/badge/free-2489CA?style=flat-square).
 - **[LPDP](https://lpdp.kemenkeu.go.id/en/)** - Indonesian government scholarships for master's and doctoral study ![free](https://img.shields.io/badge/free-2489CA?style=flat-square).
 - **[Mandela Rhodes Scholarship](https://www.mandelarhodes.org/scholarship/apply/)** - Fully funded postgraduate scholarship and leadership program for African students ![free](https://img.shields.io/badge/free-2489CA?style=flat-square).
