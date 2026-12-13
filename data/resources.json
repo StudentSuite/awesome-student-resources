@@ -1,5 +1,16 @@
 [
   {
+    "name": "500Toolbox",
+    "url": "https://www.500toolbox.com/",
+    "description": "Use free PDF, image, calculator and study tools without signup",
+    "pricing": "free",
+    "tags": [
+      "free"
+    ],
+    "section": "Student Discounts & Free Access",
+    "subsection": null
+  },
+  {
     "name": "Adobe Creative Cloud",
     "url": "https://www.adobe.com/creativecloud/buy/students.html",
     "description": "Discounted Creative Cloud subscription for verified students",
