@@ -1,16 +1,5 @@
 [
   {
-    "name": "500Toolbox",
-    "url": "https://www.500toolbox.com/",
-    "description": "Use free PDF, image, calculator and study tools without signup",
-    "pricing": "free",
-    "tags": [
-      "free"
-    ],
-    "section": "Student Discounts & Free Access",
-    "subsection": null
-  },
-  {
     "name": "Adobe Creative Cloud",
     "url": "https://www.adobe.com/creativecloud/buy/students.html",
     "description": "Discounted Creative Cloud subscription for verified students",
@@ -1222,6 +1211,17 @@
     "subsection": "Applications & Resumes"
   },
   {
+    "name": "Creditable Hackathon Project Brief",
+    "url": "https://creditable.vc/guide/hackathon-project-after-deadline",
+    "description": "Turn a hackathon demo into a portfolio project",
+    "pricing": "free",
+    "tags": [
+      "free"
+    ],
+    "section": "University & Career Prep",
+    "subsection": "Building & Competitions"
+  },
+  {
     "name": "Devpost",
     "url": "https://devpost.com/",
     "description": "Student hackathon platform with thousands of student-run events",
@@ -1396,6 +1396,18 @@
     "pricing": "free",
     "tags": [
       "free"
+    ],
+    "section": "University & Career Prep",
+    "subsection": "Building & Competitions"
+  },
+  {
+    "name": "TrueDraft CAD",
+    "url": "https://www.truedraftcad.com",
+    "description": "Draft 2D/3D floor plans in your browser (DXF/PDF/STL)",
+    "pricing": "freemium",
+    "tags": [
+      "FOSS",
+      "freemium"
     ],
     "section": "University & Career Prep",
     "subsection": "Building & Competitions"
