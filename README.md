@@ -443,6 +443,7 @@ GitHub repositories worth starring: rosters, roadmaps, and starter material any 
 <details open>
 <summary>Helpful Repositories resources</summary>
 
+- **[ats-resume-templates](https://github.com/poetsc/ats-resume-templates)** - Download 19 MIT-licensed single-column ATS Word and Markdown resume templates ![FOSS](https://img.shields.io/badge/FOSS-3DA639?style=flat-square) ![free](https://img.shields.io/badge/free-2489CA?style=flat-square).
 - **[Awesome-CV](https://github.com/posquit0/Awesome-CV)** - LaTeX template for polished resumes, CVs, and cover letters ![FOSS](https://img.shields.io/badge/FOSS-3DA639?style=flat-square) ![free](https://img.shields.io/badge/free-2489CA?style=flat-square).
 - **[awesome-digital-humanities](https://github.com/dh-tech/awesome-digital-humanities)** - Curated tools and resources for computational and quantitative humanities research ![FOSS](https://img.shields.io/badge/FOSS-3DA639?style=flat-square) ![free](https://img.shields.io/badge/free-2489CA?style=flat-square).
 - **[awesome-quant](https://github.com/wilsonfreitas/awesome-quant)** - Curated libraries, papers, and tools for quantitative finance ![free](https://img.shields.io/badge/free-2489CA?style=flat-square).
