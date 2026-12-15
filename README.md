@@ -11,7 +11,7 @@ A curated list of the best software, tools, textbooks, channels, and resources f
 
 [![License: MIT](https://img.shields.io/badge/License-MIT-yellow.svg)](LICENSE)
 [![PRs Welcome](https://img.shields.io/badge/PRs-welcome-brightgreen.svg)](CONTRIBUTING.md)
-![Resources](https://img.shields.io/badge/resources-385-blue)
+![Resources](https://img.shields.io/badge/resources-386-blue)
 ![Sections](https://img.shields.io/badge/sections-14-purple)
 [![Changelog](https://img.shields.io/badge/changelog-v2.0.0-lightgrey.svg)](CHANGELOG.md)
 
@@ -34,7 +34,7 @@ This list covers life around school: discounts, money, career prep, and wellbein
 | Icon | Section | Resources |
 | :-: | --- | :-: |
 | <span role="img" aria-label="Student Discounts &amp; Free Access icon">🎓</span> | [Student Discounts & Free Access](#student-discounts--free-access) | 31 |
-| <span role="img" aria-label="Scholarships &amp; Financial Aid icon">💰</span> | [Scholarships & Financial Aid](#scholarships--financial-aid) | 22 |
+| <span role="img" aria-label="Scholarships &amp; Financial Aid icon">💰</span> | [Scholarships & Financial Aid](#scholarships--financial-aid) | 23 |
 | <span role="img" aria-label="Financial Literacy &amp; Money Management icon">💵</span> | [Financial Literacy & Money Management](#financial-literacy--money-management) | 20 |
 | <span role="img" aria-label="University &amp; Career Prep icon">🎯</span> | [University & Career Prep](#university--career-prep) | 92 |
 | <span role="img" aria-label="Vocational &amp; Alternative Paths icon">🔧</span> | [Vocational & Alternative Paths](#vocational--alternative-paths) | 18 |
@@ -112,6 +112,7 @@ Legitimate, fee-free places to find money for school.
 - **[Fastweb](https://www.fastweb.com)** - Free scholarship search vetted against 1,000+ college partners ![free](https://img.shields.io/badge/free-2489CA?style=flat-square).
 - **[Federal Student Aid](https://studentaid.gov)** - The official FAFSA portal for US grants, work-study, and loans ![free](https://img.shields.io/badge/free-2489CA?style=flat-square).
 - **[FindAPhD](https://www.findaphd.com)** - Free search across PhD studentships, funding, and scholarships worldwide ![free](https://img.shields.io/badge/free-2489CA?style=flat-square).
+-  **[Fully Funded Checker](https://insurab.com/fully-funded-checker/)** - Free checker that scores what a scholarship really covers and estimates your monthly money gap ![free](https://img.shields.io/badge/free-2489CA?style=flat-square).
 - **[Fundación Carolina](https://www.fundacioncarolina.es)** - Spanish government-backed scholarships for Latin American postgraduate students ![free](https://img.shields.io/badge/free-2489CA?style=flat-square).
 - **[Global Korea Scholarship](https://www.studyinkorea.go.kr/en/plan/scholarship.do)** - South Korea's government scholarship covering tuition and living costs for international students ![free](https://img.shields.io/badge/free-2489CA?style=flat-square).
 - **[International Scholarships](https://www.internationalscholarships.com)** - Free searchable database of global scholarships for international students ![free](https://img.shields.io/badge/free-2489CA?style=flat-square).
