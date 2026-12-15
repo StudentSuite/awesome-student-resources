@@ -65,6 +65,7 @@ Legitimate free or discounted access students often miss, verify with a school e
 - **[Amazon Prime Student](https://www.amazon.com/joinstudent)** - Free six-month trial, then discounted Prime shipping and streaming ![freemium](https://img.shields.io/badge/freemium-F5A623?style=flat-square).
 - **[Apple Education Store](https://www.apple.com/us-edu/store)** - Official discount pricing on Mac and iPad for students ![paid](https://img.shields.io/badge/paid-D33833?style=flat-square).
 - **[AT&T Signature Savings](https://www.att.com/wireless/what-is-att-signature-savings/)** - Save up to 20% on AT&T wireless plans as a verified student ![paid](https://img.shields.io/badge/paid-D33833?style=flat-square).
+- **[Attendance Calculator](https://attendancecalculator.org)** - Calculate attendance percentage, safe bunks, and recovery classes needed ![free](https://img.shields.io/badge/free-2489CA?style=flat-square)
 - **[Autodesk Education](https://www.autodesk.com/education/edu-software/overview)** - Free one-year access to Autodesk design and engineering software for verified students ![free](https://img.shields.io/badge/free-2489CA?style=flat-square).
 - **[Buddy4Study Student Discounts](https://www.buddy4study.com/student-discounts)** - Verified student offers from Indian and global brands ![free](https://img.shields.io/badge/free-2489CA?style=flat-square).
 - **[Canva for Education](https://www.canva.com/education/)** - Canva's paid design tools free for verified K-12 students and teachers ![free](https://img.shields.io/badge/free-2489CA?style=flat-square).
