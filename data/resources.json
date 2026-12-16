@@ -1,16 +1,5 @@
 [
   {
-    "name": "500Toolbox",
-    "url": "https://www.500toolbox.com/",
-    "description": "Use free PDF, image, calculator and study tools without signup",
-    "pricing": "free",
-    "tags": [
-      "free"
-    ],
-    "section": "Student Discounts & Free Access",
-    "subsection": null
-  },
-  {
     "name": "Adobe Creative Cloud",
     "url": "https://www.adobe.com/creativecloud/buy/students.html",
     "description": "Discounted Creative Cloud subscription for verified students",
@@ -246,6 +235,17 @@
     "name": "Notion for Education",
     "url": "https://www.notion.com/product/notion-for-education",
     "description": "Notion's paid plan free for students with a school email",
+    "pricing": "free",
+    "tags": [
+      "free"
+    ],
+    "section": "Student Discounts & Free Access",
+    "subsection": null
+  },
+  {
+    "name": "NOVIP",
+    "url": "https://novip.site",
+    "description": "Process PDFs, ID photos, Excel, and grades locally in your browser",
     "pricing": "free",
     "tags": [
       "free"
@@ -1396,6 +1396,18 @@
     "pricing": "free",
     "tags": [
       "free"
+    ],
+    "section": "University & Career Prep",
+    "subsection": "Building & Competitions"
+  },
+  {
+    "name": "TrueDraft CAD",
+    "url": "https://www.truedraftcad.com",
+    "description": "Draft 2D/3D floor plans in your browser (DXF/PDF/STL)",
+    "pricing": "freemium",
+    "tags": [
+      "FOSS",
+      "freemium"
     ],
     "section": "University & Career Prep",
     "subsection": "Building & Competitions"
