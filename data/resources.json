@@ -441,7 +441,18 @@
     "subsection": null
   },
   {
-    "name": "Fundación Carolina",
+    "name": "Fully Funded Checker",
+      "url": "https://insurab.com/fully-funded-checker/",
+      "description": "Free checker that scores what a scholarship really covers and estimates your monthly money gap",
+      "pricing": "free",
+      "tags": [
+        "free"
+      ],
+      "section": "Scholarships & Financial Aid",
+      "subsection": null
+    },
+    {
+      "name": "Fundación Carolina",
     "url": "https://www.fundacioncarolina.es",
     "description": "Spanish government-backed scholarships for Latin American postgraduate students",
     "pricing": "free",
