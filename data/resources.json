@@ -55,6 +55,17 @@
     "subsection": null
   },
   {
+    "name": "Attendance Calculator",
+    "url": "https://attendancecalculator.org",
+    "description": "Calculate attendance percentage, safe bunks, and recovery classes needed",
+    "pricing": "free",
+    "tags": [
+      "free"
+    ],
+    "section": "Student Discounts & Free Access",
+    "subsection": null
+  },
+  {
     "name": "Autodesk Education",
     "url": "https://www.autodesk.com/education/edu-software/overview",
     "description": "Free one-year access to Autodesk design and engineering software for verified students",
