@@ -441,18 +441,7 @@
     "subsection": null
   },
   {
-    "name": "Fully Funded Checker",
-      "url": "https://insurab.com/fully-funded-checker/",
-      "description": "Free checker that scores what a scholarship really covers and estimates your monthly money gap",
-      "pricing": "free",
-      "tags": [
-        "free"
-      ],
-      "section": "Scholarships & Financial Aid",
-      "subsection": null
-    },
-    {
-      "name": "Fundación Carolina",
+    "name": "Fundación Carolina",
     "url": "https://www.fundacioncarolina.es",
     "description": "Spanish government-backed scholarships for Latin American postgraduate students",
     "pricing": "free",
@@ -1407,6 +1396,18 @@
     "pricing": "free",
     "tags": [
       "free"
+    ],
+    "section": "University & Career Prep",
+    "subsection": "Building & Competitions"
+  },
+  {
+    "name": "TrueDraft CAD",
+    "url": "https://www.truedraftcad.com",
+    "description": "Draft 2D/3D floor plans in your browser (DXF/PDF/STL)",
+    "pricing": "freemium",
+    "tags": [
+      "FOSS",
+      "freemium"
     ],
     "section": "University & Career Prep",
     "subsection": "Building & Competitions"
