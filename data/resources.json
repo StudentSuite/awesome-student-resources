@@ -3605,6 +3605,17 @@
     "subsection": null
   },
   {
+    "name": "FocusedSolved",
+    "url": "https://focusedsolved.com",
+    "description": "Run 25-minute Pomodoro focus sessions with breaks and on-device tasks, no signup",
+    "pricing": "free",
+    "tags": [
+      "free"
+    ],
+    "section": "Guides & How-Tos",
+    "subsection": null
+  },
+  {
     "name": "How to Email a Professor",
     "url": "https://dennislearningcenter.osu.edu/how-to-email-a-professor/",
     "description": "Write clear, polite emails to professors",
