@@ -2793,6 +2793,18 @@
     "subsection": null
   },
   {
+    "name": "Orkas",
+    "url": "https://github.com/Orkas-AI/Orkas",
+    "description": "Organize coursework files and AI-assisted notes in desktop projects",
+    "pricing": "free",
+    "tags": [
+      "FOSS",
+      "free"
+    ],
+    "section": "FOSS Picks",
+    "subsection": null
+  },
+  {
     "name": "SageMath",
     "url": "https://www.sagemath.org",
     "description": "Do algebra, calculus and number theory in open math software",
