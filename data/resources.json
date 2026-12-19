@@ -2912,6 +2912,18 @@
     "subsection": null
   },
   {
+    "name": "ats-resume-templates",
+    "url": "https://github.com/poetsc/ats-resume-templates",
+    "description": "Download 19 MIT-licensed single-column ATS Word and Markdown resume templates",
+    "pricing": "free",
+    "tags": [
+      "FOSS",
+      "free"
+    ],
+    "section": "Helpful Repositories",
+    "subsection": null
+  },
+  {
     "name": "Awesome-CV",
     "url": "https://github.com/posquit0/Awesome-CV",
     "description": "LaTeX template for polished resumes, CVs, and cover letters",
