@@ -243,6 +243,17 @@
     "subsection": null
   },
   {
+    "name": "NoAI Toolkit",
+    "url": "https://noai-toolkit.vercel.app",
+    "description": "Find verified free student offers, including for distance students",
+    "pricing": "free",
+    "tags": [
+      "free"
+    ],
+    "section": "Student Discounts & Free Access",
+    "subsection": null
+  },
+  {
     "name": "NoteGoblin",
     "url": "https://notegoblin-app.vercel.app",
     "description": "Turn your own notes or lecture recordings into flashcards and quizzes",
