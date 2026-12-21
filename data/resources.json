@@ -3074,6 +3074,18 @@
     "subsection": null
   },
   {
+    "name": "Lynote AI Study Agent",
+    "url": "https://github.com/lynote-ai/ai-study-agent",
+    "description": "Inspect permission-gated tutoring and source-grounded study planning",
+    "pricing": "free",
+    "tags": [
+      "FOSS",
+      "free"
+    ],
+    "section": "Helpful Repositories",
+    "subsection": null
+  },
+  {
     "name": "ossu/computer-science",
     "url": "https://github.com/ossu/computer-science",
     "description": "Free self-taught computer science curriculum with full course list",
