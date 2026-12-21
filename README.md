@@ -11,7 +11,7 @@ A curated list of the best software, tools, textbooks, channels, and resources f
 
 [![License: MIT](https://img.shields.io/badge/License-MIT-yellow.svg)](LICENSE)
 [![PRs Welcome](https://img.shields.io/badge/PRs-welcome-brightgreen.svg)](CONTRIBUTING.md)
-![Resources](https://img.shields.io/badge/resources-391-blue)
+![Resources](https://img.shields.io/badge/resources-393-blue)
 ![Sections](https://img.shields.io/badge/sections-14-purple)
 [![Changelog](https://img.shields.io/badge/changelog-v2.0.0-lightgrey.svg)](CHANGELOG.md)
 
@@ -33,10 +33,10 @@ This list covers life around school: discounts, money, career prep, and wellbein
 
 | Icon | Section | Resources |
 | :-: | --- | :-: |
-| <span role="img" aria-label="Student Discounts &amp; Free Access icon">🎓</span> | [Student Discounts & Free Access](#student-discounts--free-access) | 33 |
+| <span role="img" aria-label="Student Discounts &amp; Free Access icon">🎓</span> | [Student Discounts & Free Access](#student-discounts--free-access) | 34 |
 | <span role="img" aria-label="Scholarships &amp; Financial Aid icon">💰</span> | [Scholarships & Financial Aid](#scholarships--financial-aid) | 24 |
 | <span role="img" aria-label="Financial Literacy &amp; Money Management icon">💵</span> | [Financial Literacy & Money Management](#financial-literacy--money-management) | 20 |
-| <span role="img" aria-label="University &amp; Career Prep icon">🎯</span> | [University & Career Prep](#university--career-prep) | 93 |
+| <span role="img" aria-label="University &amp; Career Prep icon">🎯</span> | [University & Career Prep](#university--career-prep) | 94 |
 | <span role="img" aria-label="Vocational &amp; Alternative Paths icon">🔧</span> | [Vocational & Alternative Paths](#vocational--alternative-paths) | 18 |
 | <span role="img" aria-label="Debate &amp; Public Speaking icon">🎤</span> | [Debate & Public Speaking](#debate--public-speaking) | 21 |
 | <span role="img" aria-label="Homeschooling icon">🏠</span> | [Homeschooling](#homeschooling) | 18 |
@@ -71,6 +71,7 @@ Legitimate free or discounted access students often miss, verify with a school e
 - **[Buddy4Study Student Discounts](https://www.buddy4study.com/student-discounts)** - Verified student offers from Indian and global brands ![free](https://img.shields.io/badge/free-2489CA?style=flat-square).
 - **[Canva for Education](https://www.canva.com/education/)** - Canva's paid design tools free for verified K-12 students and teachers ![free](https://img.shields.io/badge/free-2489CA?style=flat-square).
 - **[Documento Nacional do Estudante](https://www.documentodoestudante.com.br/)** - Brazil's official student ID for half-price tickets ![paid](https://img.shields.io/badge/paid-D33833?style=flat-square).
+- **[DrawMini](https://drawmini.com)** - Draw with a free browser Paint 11 without Windows ![free](https://img.shields.io/badge/free-2489CA?style=flat-square).
 - **[European Youth Card](https://eyca.org)** - Get discounts across Europe with a card for anyone under 31 ![paid](https://img.shields.io/badge/paid-D33833?style=flat-square).
 - **[Figma Education](https://www.figma.com/education/)** - Figma's paid plan free for students and educators with verification ![free](https://img.shields.io/badge/free-2489CA?style=flat-square).
 - **[GetYouTubeTranscript](https://getyoutubetranscript.com)** - Get YouTube lecture transcripts with timestamps and AI summaries ![freemium](https://img.shields.io/badge/freemium-F5A623?style=flat-square).
@@ -185,6 +186,7 @@ What comes after exams: applications, resumes, interviews, and time away from th
 - **[CollegeVine](https://www.collegevine.com)** - Free peer and expert reviews for your college application essays ![freemium](https://img.shields.io/badge/freemium-F5A623?style=flat-square).
 - **[Common App](https://www.commonapp.org)** - The official application portal used by 1,000+ colleges ![free](https://img.shields.io/badge/free-2489CA?style=flat-square).
 - **[CUET](https://cuet.nta.nic.in)** - India's official centralized entrance test for university admissions ![free](https://img.shields.io/badge/free-2489CA?style=flat-square).
+- **[cv.cm Resume Builder](https://cv.cm/en/resume-builder/)** - Build an ATS-friendly resume and export a PDF, no signup ![free](https://img.shields.io/badge/free-2489CA?style=flat-square).
 - **[CVfy](https://cvfy.dev)** - Turn your resume into a hosted portfolio website ![free](https://img.shields.io/badge/free-2489CA?style=flat-square).
 - **[Docexp](https://docexp.com/category/id-exam)** - Resize exam application photos and signatures to exact pixels and KB ![free](https://img.shields.io/badge/free-2489CA?style=flat-square).
 - **[Europass](https://europass.europa.eu)** - EU's free CV and cover letter builder with skills tools ![free](https://img.shields.io/badge/free-2489CA?style=flat-square).

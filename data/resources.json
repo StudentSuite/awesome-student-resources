@@ -110,6 +110,17 @@
     "subsection": null
   },
   {
+    "name": "DrawMini",
+    "url": "https://drawmini.com",
+    "description": "Draw with a free browser Paint 11 without Windows",
+    "pricing": "free",
+    "tags": [
+      "free"
+    ],
+    "section": "Student Discounts & Free Access",
+    "subsection": null
+  },
+  {
     "name": "European Youth Card",
     "url": "https://eyca.org",
     "description": "Get discounts across Europe with a card for anyone under 31",
@@ -939,6 +950,17 @@
     "name": "CUET",
     "url": "https://cuet.nta.nic.in",
     "description": "India's official centralized entrance test for university admissions",
+    "pricing": "free",
+    "tags": [
+      "free"
+    ],
+    "section": "University & Career Prep",
+    "subsection": "Applications & Resumes"
+  },
+  {
+    "name": "cv.cm Resume Builder",
+    "url": "https://cv.cm/en/resume-builder/",
+    "description": "Build an ATS-friendly resume and export a PDF, no signup",
     "pricing": "free",
     "tags": [
       "free"
