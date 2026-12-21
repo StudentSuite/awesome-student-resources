@@ -936,6 +936,17 @@
     "subsection": "Applications & Resumes"
   },
   {
+    "name": "cv.cm Resume Builder",
+    "url": "https://cv.cm/en/resume-builder/",
+    "description": "Build an ATS-friendly resume and export a PDF, no signup",
+    "pricing": "free",
+    "tags": [
+      "free"
+    ],
+    "section": "University & Career Prep",
+    "subsection": "Applications & Resumes"
+  },
+  {
     "name": "CVfy",
     "url": "https://cvfy.dev",
     "description": "Turn your resume into a hosted portfolio website",
