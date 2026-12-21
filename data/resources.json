@@ -99,6 +99,17 @@
     "subsection": null
   },
   {
+    "name": "DevDeals Student Discounts",
+    "url": "https://devdeals.dev/student-discounts",
+    "description": "Find dated student offers for AI and developer tools",
+    "pricing": "free",
+    "tags": [
+      "free"
+    ],
+    "section": "Student Discounts & Free Access",
+    "subsection": null
+  },
+  {
     "name": "Documento Nacional do Estudante",
     "url": "https://www.documentodoestudante.com.br/",
     "description": "Brazil's official student ID for half-price tickets",
