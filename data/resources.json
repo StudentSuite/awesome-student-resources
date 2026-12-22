@@ -1013,6 +1013,17 @@
     "subsection": "Applications & Resumes"
   },
   {
+    "name": "InternPrep AI",
+    "url": "https://internprep-ai.golash.in/",
+    "description": "Practice AI interviews with follow-up questions and a written report",
+    "pricing": "freemium",
+    "tags": [
+      "freemium"
+    ],
+    "section": "University & Career Prep",
+    "subsection": "Applications & Resumes"
+  },
+  {
     "name": "JobEmerge",
     "url": "https://www.jobemerge.work",
     "description": "Check job fit and translate resumes into 19 languages",
