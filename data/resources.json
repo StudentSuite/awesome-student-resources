@@ -1002,6 +1002,17 @@
     "subsection": "Applications & Resumes"
   },
   {
+    "name": "GradeCalculator.top",
+    "url": "https://gradecalculator.top/weighted-gpa-calculator",
+    "description": "Calculate weighted and university GPAs locally with zero signup",
+    "pricing": "free",
+    "tags": [
+      "free"
+    ],
+    "section": "University & Career Prep",
+    "subsection": "Applications & Resumes"
+  },
+  {
     "name": "IB Doctor University Requirements",
     "url": "https://ibdoctor.co.uk/universities",
     "description": "Look up IB requirements at 111 UK, German, Austrian and Swiss universities",
