@@ -440,6 +440,7 @@ Fully free and open-source tools worth installing.
 </details>
 
 ---
+- **[Word Atlas](https://github.com/designfuchen/word-atlas)** - Open-source CC BY 4.0 dataset and zero-signup web explorer for 7,298 custom-illustrated IELTS, TOEFL, and academic English words ![FOSS](https://img.shields.io/badge/FOSS-3DA639?style=flat-square) ![free](https://img.shields.io/badge/free-2489CA?style=flat-square).
 
 ## Helpful Repositories
 
