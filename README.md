@@ -11,7 +11,7 @@ A curated list of the best software, tools, textbooks, channels, and resources f
 
 [![License: MIT](https://img.shields.io/badge/License-MIT-yellow.svg)](LICENSE)
 [![PRs Welcome](https://img.shields.io/badge/PRs-welcome-brightgreen.svg)](CONTRIBUTING.md)
-![Resources](https://img.shields.io/badge/resources-391-blue)
+![Resources](https://img.shields.io/badge/resources-392-blue)
 ![Sections](https://img.shields.io/badge/sections-14-purple)
 [![Changelog](https://img.shields.io/badge/changelog-v2.0.0-lightgrey.svg)](CHANGELOG.md)
 
@@ -33,7 +33,7 @@ This list covers life around school: discounts, money, career prep, and wellbein
 
 | Icon | Section | Resources |
 | :-: | --- | :-: |
-| <span role="img" aria-label="Student Discounts &amp; Free Access icon">🎓</span> | [Student Discounts & Free Access](#student-discounts--free-access) | 34 |
+| <span role="img" aria-label="Student Discounts &amp; Free Access icon">🎓</span> | [Student Discounts & Free Access](#student-discounts--free-access) | 35 |
 | <span role="img" aria-label="Scholarships &amp; Financial Aid icon">💰</span> | [Scholarships & Financial Aid](#scholarships--financial-aid) | 23 |
 | <span role="img" aria-label="Financial Literacy &amp; Money Management icon">💵</span> | [Financial Literacy & Money Management](#financial-literacy--money-management) | 20 |
 | <span role="img" aria-label="University &amp; Career Prep icon">🎯</span> | [University & Career Prep](#university--career-prep) | 94 |
@@ -76,6 +76,7 @@ Legitimate free or discounted access students often miss, verify with a school e
 - **[Figma Education](https://www.figma.com/education/)** - Figma's paid plan free for students and educators with verification ![free](https://img.shields.io/badge/free-2489CA?style=flat-square).
 - **[GetYouTubeTranscript](https://getyoutubetranscript.com)** - Get YouTube lecture transcripts with timestamps and AI summaries ![freemium](https://img.shields.io/badge/freemium-F5A623?style=flat-square).
 - **[GitHub Student Developer Pack](https://education.github.com/pack)** - Free developer tools and credits for verified students ![free](https://img.shields.io/badge/free-2489CA?style=flat-square).
+- **[GladDoc](https://gladdoc.com)** - Edit, merge and convert PDFs free in browser without signup ![free](https://img.shields.io/badge/free-2489CA?style=flat-square).
 - **[Grammarly for Education](https://www.grammarly.com/edu)** - AI writing assistant free for verified students and schools ![freemium](https://img.shields.io/badge/freemium-F5A623?style=flat-square).
 - **[ISIC](https://www.isic.org)** - Global student ID unlocking transit, travel, and retail discounts ![paid](https://img.shields.io/badge/paid-D33833?style=flat-square).
 - **[JetBrains for Students](https://www.jetbrains.com/academy/student-pack/)** - All JetBrains IDEs free for students with a school email ![free](https://img.shields.io/badge/free-2489CA?style=flat-square).
