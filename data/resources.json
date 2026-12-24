@@ -980,6 +980,17 @@
     "subsection": "Applications & Resumes"
   },
   {
+    "name": "EmailToJob",
+    "url": "https://emailtojob.ca",
+    "description": "Find recruiter emails and draft internship cold emails",
+    "pricing": "freemium",
+    "tags": [
+      "freemium"
+    ],
+    "section": "University & Career Prep",
+    "subsection": "Applications & Resumes"
+  },
+  {
     "name": "Europass",
     "url": "https://europass.europa.eu",
     "description": "EU's free CV and cover letter builder with skills tools",
