@@ -88,6 +88,17 @@
     "subsection": null
   },
   {
+    "name": "CalcLabb CGPA Calculator",
+    "url": "https://calclabb.com/education/cgpa-calculator",
+    "description": "Calculate CGPA across semesters and plan a target",
+    "pricing": "free",
+    "tags": [
+      "free"
+    ],
+    "section": "Student Discounts & Free Access",
+    "subsection": null
+  },
+  {
     "name": "Canva for Education",
     "url": "https://www.canva.com/education/",
     "description": "Canva's paid design tools free for verified K-12 students and teachers",
@@ -246,6 +257,17 @@
     "name": "Microsoft 365 Education",
     "url": "https://www.microsoft.com/en-us/education/products/office",
     "description": "Free Word, Excel, PowerPoint, and Teams with a school email",
+    "pricing": "free",
+    "tags": [
+      "free"
+    ],
+    "section": "Student Discounts & Free Access",
+    "subsection": null
+  },
+  {
+    "name": "Nail Excel Pro for Students",
+    "url": "https://nailexcel.com/free-excel-course-for-students",
+    "description": "Practice Excel and accounting free with a school email",
     "pricing": "free",
     "tags": [
       "free"
