@@ -639,6 +639,17 @@
     "subsection": null
   },
   {
+    "name": "VrittiMitra",
+    "url": "https://vrittimitra.vercel.app",
+    "description": "Find Indian scholarships with eligibility checks and last dates",
+    "pricing": "free",
+    "tags": [
+      "free"
+    ],
+    "section": "Scholarships & Financial Aid",
+    "subsection": null
+  },
+  {
     "name": "Wells Fargo Stacey Milbern Scholarship",
     "url": "https://scholarshipamerica.org/scholarship/pwdscholarship/",
     "description": "Apply for renewable awards for US students with disabilities",
