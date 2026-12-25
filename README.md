@@ -69,6 +69,7 @@ Legitimate free or discounted access students often miss, verify with a school e
 - **[Attendance Calculator](https://attendancecalculator.org)** - Calculate attendance percentage, safe bunks, and recovery classes needed ![free](https://img.shields.io/badge/free-2489CA?style=flat-square).
 - **[Autodesk Education](https://www.autodesk.com/education/edu-software/overview)** - Free one-year access to Autodesk design and engineering software for verified students ![free](https://img.shields.io/badge/free-2489CA?style=flat-square).
 - **[Buddy4Study Student Discounts](https://www.buddy4study.com/student-discounts)** - Verified student offers from Indian and global brands ![free](https://img.shields.io/badge/free-2489CA?style=flat-square).
+- **[CalcLabb CGPA Calculator](https://calclabb.com/education/cgpa-calculator)** - Calculate CGPA across semesters and plan a target ![free](https://img.shields.io/badge/free-2489CA?style=flat-square).
 - **[Canva for Education](https://www.canva.com/education/)** - Canva's paid design tools free for verified K-12 students and teachers ![free](https://img.shields.io/badge/free-2489CA?style=flat-square).
 - **[Documento Nacional do Estudante](https://www.documentodoestudante.com.br/)** - Brazil's official student ID for half-price tickets ![paid](https://img.shields.io/badge/paid-D33833?style=flat-square).
 - **[DrawMini](https://drawmini.com)** - Draw with a free browser Paint 11 without Windows ![free](https://img.shields.io/badge/free-2489CA?style=flat-square).
