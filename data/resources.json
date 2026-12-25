@@ -254,6 +254,17 @@
     "subsection": null
   },
   {
+    "name": "Nail Excel Pro for Students",
+    "url": "https://nailexcel.com/free-excel-course-for-students",
+    "description": "Practice Excel and accounting free with a school email",
+    "pricing": "free",
+    "tags": [
+      "free"
+    ],
+    "section": "Student Discounts & Free Access",
+    "subsection": null
+  },
+  {
     "name": "NoteGoblin",
     "url": "https://notegoblin-app.vercel.app",
     "description": "Turn your own notes or lecture recordings into flashcards and quizzes",
