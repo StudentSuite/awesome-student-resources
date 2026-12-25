@@ -275,6 +275,7 @@ Hackathons, competitions, and the tools to build something worth entering.
 - **[SWAP Working Holidays](https://swap.ca)** - Canada's nonprofit work-and-travel program for gap-year and study/work abroad placements ![paid](https://img.shields.io/badge/paid-D33833?style=flat-square).
 - **[Turing Scheme](https://www.gov.uk/guidance/turing-scheme-apply-for-funding-for-international-placements)** - The UK government's official study and work abroad funding scheme guidance ![free](https://img.shields.io/badge/free-2489CA?style=flat-square).
 - **[Türkiye Scholarships](https://www.turkiyeburslari.gov.tr/page/education-in-turkey-2)** - Turkey's official full scholarship and student exchange program for international students ![free](https://img.shields.io/badge/free-2489CA?style=flat-square).
+- **[Uniacross](https://uniacross.com)** - Compare university deadlines, entry rules and costs in 13 countries ![free](https://img.shields.io/badge/free-2489CA?style=flat-square).
 
 </details>
 
