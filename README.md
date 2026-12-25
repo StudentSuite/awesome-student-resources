@@ -79,6 +79,7 @@ Legitimate free or discounted access students often miss, verify with a school e
 - **[GitHub Student Developer Pack](https://education.github.com/pack)** - Free developer tools and credits for verified students ![free](https://img.shields.io/badge/free-2489CA?style=flat-square).
 - **[Grammarly for Education](https://www.grammarly.com/edu)** - AI writing assistant free for verified students and schools ![freemium](https://img.shields.io/badge/freemium-F5A623?style=flat-square).
 - **[ISIC](https://www.isic.org)** - Global student ID unlocking transit, travel, and retail discounts ![paid](https://img.shields.io/badge/paid-D33833?style=flat-square).
+- **[JLPT Read](https://jlptread.com/jlpt-reading)** - Ad-free Japanese graded reading (N5–N1) with audio narration, illustrated vocab topics, and free no-login study tools ![freemium](https://img.shields.io/badge/freemium-F5A623?style=flat-square).
 - **[JetBrains for Students](https://www.jetbrains.com/academy/student-pack/)** - All JetBrains IDEs free for students with a school email ![free](https://img.shields.io/badge/free-2489CA?style=flat-square).
 - **[Kilobat Pro for Students](https://kilobat.app/students)** - Diagnose Mac networks with renewable annual Pro on two Macs ![free](https://img.shields.io/badge/free-2489CA?style=flat-square).
 - **[LanguageTool](https://languagetool.org)** - Open-source grammar and spell checker with a free tier ![FOSS](https://img.shields.io/badge/FOSS-3DA639?style=flat-square) ![freemium](https://img.shields.io/badge/freemium-F5A623?style=flat-square).
