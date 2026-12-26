@@ -596,6 +596,7 @@ Free, reputable support for stress, burnout, and everything school doesn't teach
 - **[Nightline Europe](https://nightlines.eu/europe/)** - Network of student-run anonymous listening services across Europe ![free](https://img.shields.io/badge/free-2489CA?style=flat-square).
 - **[SADAG](https://www.sadag.org)** - South African helplines and free support groups for depression and anxiety ![free](https://img.shields.io/badge/free-2489CA?style=flat-square).
 - **[Samaritans](https://www.samaritans.org/)** - Free, confidential support from trained listeners, 24 hours a day ![free](https://img.shields.io/badge/free-2489CA?style=flat-square).
+- **[SleepCalcPro](https://sleepcalcpro.com)** - Free sleep calculator that works out bedtime and wake-up times from natural sleep cycles, so students wake refreshed, not groggy ![free](https://img.shields.io/badge/free-2489CA?style=flat-square)
 - **[Student Minds](https://www.studentminds.org.uk/advice-and-info/feeling-homesick-at-university/)** - UK student mental health charity's free guide to coping with homesickness ![free](https://img.shields.io/badge/free-2489CA?style=flat-square).
 - **[Tele-MANAS](https://telemanas.mohfw.gov.in)** - India's free 24/7 mental health helpline, dial 14416 ![free](https://img.shields.io/badge/free-2489CA?style=flat-square).
 - **[TELL Japan](https://telljp.com)** - English and Japanese lifeline, chat, and counseling in Japan ![freemium](https://img.shields.io/badge/freemium-F5A623?style=flat-square).
