@@ -379,6 +379,7 @@ Curriculum, planning, record-keeping, and the logistics of learning at home.
 - **[DUNEHA](https://duneha.org)** - Free homeschooling community and support association for Dubai and the Northern Emirates ![free](https://img.shields.io/badge/free-2489CA?style=flat-square).
 - **[Easy Peasy All-in-One Homeschool](https://allinonehomeschool.com)** - Free, complete K-12 curriculum you can follow day by day ![free](https://img.shields.io/badge/free-2489CA?style=flat-square).
 - **[Eduscol: L'instruction en famille](https://eduscol.education.gouv.fr/5064/l-instruction-dans-la-famille)** - France's official Ministry of Education guidance on home education authorization ![free](https://img.shields.io/badge/free-2489CA?style=flat-square).
+- **[Electricity from first principles](https://sidechair.io/courses/electricity/)** - Learn electricity through interactive chapters, no account needed ![free](https://img.shields.io/badge/free-2489CA?style=flat-square).
 - **[Freedom Homeschooling](https://freedomhomeschooling.com)** - Free directory of free homeschool curricula sorted by subject ![free](https://img.shields.io/badge/free-2489CA?style=flat-square).
 - **[GOV.UK Home Education](https://www.gov.uk/home-education)** - Official UK government guidance on home education rights ![free](https://img.shields.io/badge/free-2489CA?style=flat-square).
 - **[HAPI](https://hapi.ph)** - Nonprofit national network and advocacy for homeschooling families in the Philippines ![free](https://img.shields.io/badge/free-2489CA?style=flat-square).
