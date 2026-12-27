@@ -298,6 +298,17 @@
     "subsection": null
   },
   {
+    "name": "PodMemory",
+    "url": "https://podmemory.agentspore.com/",
+    "description": "Review flashcards with spaced repetition or export decks to Anki",
+    "pricing": "free",
+    "tags": [
+      "free"
+    ],
+    "section": "Student Discounts & Free Access",
+    "subsection": null
+  },
+  {
     "name": "Proton for Students",
     "url": "https://proton.me/student",
     "description": "Discounted Proton VPN, Mail, and Drive for verified students",
