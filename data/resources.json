@@ -309,6 +309,17 @@
     "subsection": null
   },
   {
+    "name": "PurposeGate",
+    "url": "https://purposegate.com",
+    "description": "Pause before distracting iPhone apps, half-price first year for students",
+    "pricing": "freemium",
+    "tags": [
+      "freemium"
+    ],
+    "section": "Student Discounts & Free Access",
+    "subsection": null
+  },
+  {
     "name": "Rakuten Gakuwari",
     "url": "https://event.rakuten.co.jp/young/",
     "description": "Free Japanese shopping and entertainment discount program for students aged 15-25",
