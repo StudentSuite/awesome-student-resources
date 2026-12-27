@@ -11,7 +11,7 @@ A curated list of the best software, tools, textbooks, channels, and resources f
 
 [![License: MIT](https://img.shields.io/badge/License-MIT-yellow.svg)](LICENSE)
 [![PRs Welcome](https://img.shields.io/badge/PRs-welcome-brightgreen.svg)](CONTRIBUTING.md)
-![Resources](https://img.shields.io/badge/resources-395-blue)
+![Resources](https://img.shields.io/badge/resources-396-blue)
 ![Sections](https://img.shields.io/badge/sections-14-purple)
 [![Changelog](https://img.shields.io/badge/changelog-v2.0.0-lightgrey.svg)](CHANGELOG.md)
 
@@ -88,6 +88,7 @@ Legitimate free or discounted access students often miss, verify with a school e
 - **[Nail Excel Pro for Students](https://nailexcel.com/free-excel-course-for-students)** - Practice Excel and accounting free with a school email ![free](https://img.shields.io/badge/free-2489CA?style=flat-square).
 - **[NoteGoblin](https://notegoblin-app.vercel.app)** - Turn your own notes or lecture recordings into flashcards and quizzes ![freemium](https://img.shields.io/badge/freemium-F5A623?style=flat-square).
 - **[Notion for Education](https://www.notion.com/product/notion-for-education)** - Notion's paid plan free for students with a school email ![free](https://img.shields.io/badge/free-2489CA?style=flat-square).
+- **[PDF2gos](https://pdf2gos.pages.dev/)** - Scan, sign and resize PDF and photo files without signup ![free](https://img.shields.io/badge/free-2489CA?style=flat-square).
 - **[Proton for Students](https://proton.me/student)** - Discounted Proton VPN, Mail, and Drive for verified students ![paid](https://img.shields.io/badge/paid-D33833?style=flat-square).
 - **[Rakuten Gakuwari](https://event.rakuten.co.jp/young/)** - Free Japanese shopping and entertainment discount program for students aged 15-25 ![free](https://img.shields.io/badge/free-2489CA?style=flat-square).
 - **[Spotify Premium Student](https://www.spotify.com/student/)** - Discounted ad-free music streaming for verified students ![paid](https://img.shields.io/badge/paid-D33833?style=flat-square).
