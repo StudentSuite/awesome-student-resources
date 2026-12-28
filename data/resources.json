@@ -2943,6 +2943,18 @@
     "subsection": null
   },
   {
+    "name": "wowstudents-gpa-calc",
+    "url": "https://github.com/zestifym1771-sketch/wowstudents-gpa-calc",
+    "description": "Calculate weighted or unweighted GPA and final exam grades via CLI or MCP",
+    "pricing": "free",
+    "tags": [
+      "FOSS",
+      "free"
+    ],
+    "section": "FOSS Picks",
+    "subsection": null
+  },
+  {
     "name": "YYLO",
     "url": "https://github.com/yylo-dev/yylo",
     "description": "Orchestrate AI coding agents from the terminal with repeatable workflows",
