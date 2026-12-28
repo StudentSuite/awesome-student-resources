@@ -468,6 +468,7 @@ GitHub repositories worth starring: rosters, roadmaps, and starter material any 
 - **[public-apis](https://github.com/public-apis/public-apis)** - Directory of free public APIs for hackathon and side projects ![FOSS](https://img.shields.io/badge/FOSS-3DA639?style=flat-square) ![free](https://img.shields.io/badge/free-2489CA?style=flat-square).
 - **[system-design-primer](https://github.com/donnemartin/system-design-primer)** - Learn to design large-scale systems and prepare for interviews ![FOSS](https://img.shields.io/badge/FOSS-3DA639?style=flat-square) ![free](https://img.shields.io/badge/free-2489CA?style=flat-square).
 - **[TheAlgorithms/Python](https://github.com/TheAlgorithms/Python)** - Open-source Python implementations of algorithms and data structures ![FOSS](https://img.shields.io/badge/FOSS-3DA639?style=flat-square) ![free](https://img.shields.io/badge/free-2489CA?style=flat-square).
+- **[thesis-statistics-validation-suite](https://github.com/MUHAMMAD-JI/thesis-statistics-validation-suite)** - Check thesis statistics results against 375 Python benchmark values ![FOSS](https://img.shields.io/badge/FOSS-3DA639?style=flat-square) ![free](https://img.shields.io/badge/free-2489CA?style=flat-square).
 
 </details>
 
