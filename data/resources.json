@@ -88,6 +88,28 @@
     "subsection": null
   },
   {
+    "name": "Bunny Cleaner HEIC to JPG",
+    "url": "https://bunnycleaner.com/heic-to-jpg/",
+    "description": "Convert iPhone photos to JPEG for assignment uploads",
+    "pricing": "free",
+    "tags": [
+      "free"
+    ],
+    "section": "Student Discounts & Free Access",
+    "subsection": null
+  },
+  {
+    "name": "Bunny Sign PDF",
+    "url": "https://sign.bunnypdf.com/sign-pdf/",
+    "description": "Draw a signature on PDF forms in your browser",
+    "pricing": "free",
+    "tags": [
+      "free"
+    ],
+    "section": "Student Discounts & Free Access",
+    "subsection": null
+  },
+  {
     "name": "CalcLabb CGPA Calculator",
     "url": "https://calclabb.com/education/cgpa-calculator",
     "description": "Calculate CGPA across semesters and plan a target",
