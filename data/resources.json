@@ -3154,6 +3154,18 @@
     "subsection": null
   },
   {
+    "name": "student-perks-anywhere",
+    "url": "https://github.com/mamun-abdu/student-perks-anywhere",
+    "description": "Find free tools and courses for students outside the US",
+    "pricing": "free",
+    "tags": [
+      "FOSS",
+      "free"
+    ],
+    "section": "Helpful Repositories",
+    "subsection": null
+  },
+  {
     "name": "system-design-primer",
     "url": "https://github.com/donnemartin/system-design-primer",
     "description": "Learn to design large-scale systems and prepare for interviews",
