@@ -936,6 +936,17 @@
     "subsection": "Applications & Resumes"
   },
   {
+    "name": "clinko.ai",
+    "url": "https://clinko.ai/en/tools/linkedin-connection-request-generator",
+    "description": "Draft a short LinkedIn invitation to an alum",
+    "pricing": "free",
+    "tags": [
+      "free"
+    ],
+    "section": "University & Career Prep",
+    "subsection": "Applications & Resumes"
+  },
+  {
     "name": "College Coach Email Generator",
     "url": "https://sentry-sell-recruit.judestrahm.workers.dev/",
     "description": "Write a recruiting email to a college coach, any sport",
