@@ -1211,6 +1211,17 @@
     "subsection": "Applications & Resumes"
   },
   {
+    "name": "Testonome",
+    "url": "https://www.testonome.eu/en/",
+    "description": "Practice numerical, verbal and logical hiring tests, no signup",
+    "pricing": "free",
+    "tags": [
+      "free"
+    ],
+    "section": "University & Career Prep",
+    "subsection": "Applications & Resumes"
+  },
+  {
     "name": "The Muse",
     "url": "https://www.themuse.com/advice/cover-letters",
     "description": "Free cover letter guides, templates, and examples",
