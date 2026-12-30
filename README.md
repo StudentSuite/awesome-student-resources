@@ -91,6 +91,7 @@ Legitimate free or discounted access students often miss, verify with a school e
 - **[Proton for Students](https://proton.me/student)** - Discounted Proton VPN, Mail, and Drive for verified students ![paid](https://img.shields.io/badge/paid-D33833?style=flat-square).
 - **[Rakuten Gakuwari](https://event.rakuten.co.jp/young/)** - Free Japanese shopping and entertainment discount program for students aged 15-25 ![free](https://img.shields.io/badge/free-2489CA?style=flat-square).
 - **[Spotify Premium Student](https://www.spotify.com/student/)** - Discounted ad-free music streaming for verified students ![paid](https://img.shields.io/badge/paid-D33833?style=flat-square).
+- **[SmartEdgeTools](https://smartedgetools.com/)** - Use free final grade, GPA, and percentage student calculators in your browser, no signup ![free](https://img.shields.io/badge/free-2489CA?style=flat-square).
 - **[Student Beans](https://www.studentbeans.com)** - Verifies student status for discounts across fashion, food, and tech brands worldwide ![free](https://img.shields.io/badge/free-2489CA?style=flat-square).
 - **[StudentCard](https://www.studentcard.co.nz)** - New Zealand's student discount card for retail, food, and travel ![paid](https://img.shields.io/badge/paid-D33833?style=flat-square).
 - **[StudentVerse](https://studentverse.ae/)** - UAE student ID app unlocking discounts on food, fitness, housing, and entertainment ![free](https://img.shields.io/badge/free-2489CA?style=flat-square).
