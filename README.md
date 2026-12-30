@@ -11,7 +11,7 @@ A curated list of the best software, tools, textbooks, channels, and resources f
 
 [![License: MIT](https://img.shields.io/badge/License-MIT-yellow.svg)](LICENSE)
 [![PRs Welcome](https://img.shields.io/badge/PRs-welcome-brightgreen.svg)](CONTRIBUTING.md)
-![Resources](https://img.shields.io/badge/resources-397-blue)
+![Resources](https://img.shields.io/badge/resources-398-blue)
 ![Sections](https://img.shields.io/badge/sections-14-purple)
 [![Changelog](https://img.shields.io/badge/changelog-v2.0.0-lightgrey.svg)](CHANGELOG.md)
 
@@ -36,7 +36,7 @@ This list covers life around school: discounts, money, career prep, and wellbein
 | <span role="img" aria-label="Student Discounts &amp; Free Access icon">🎓</span> | [Student Discounts & Free Access](#student-discounts--free-access) | 36 |
 | <span role="img" aria-label="Scholarships &amp; Financial Aid icon">💰</span> | [Scholarships & Financial Aid](#scholarships--financial-aid) | 24 |
 | <span role="img" aria-label="Financial Literacy &amp; Money Management icon">💵</span> | [Financial Literacy & Money Management](#financial-literacy--money-management) | 20 |
-| <span role="img" aria-label="University &amp; Career Prep icon">🎯</span> | [University & Career Prep](#university--career-prep) | 94 |
+| <span role="img" aria-label="University &amp; Career Prep icon">🎯</span> | [University & Career Prep](#university--career-prep) | 95 |
 | <span role="img" aria-label="Vocational &amp; Alternative Paths icon">🔧</span> | [Vocational & Alternative Paths](#vocational--alternative-paths) | 18 |
 | <span role="img" aria-label="Debate &amp; Public Speaking icon">🎤</span> | [Debate & Public Speaking](#debate--public-speaking) | 21 |
 | <span role="img" aria-label="Homeschooling icon">🏠</span> | [Homeschooling](#homeschooling) | 18 |
@@ -290,6 +290,7 @@ Hackathons, competitions, and the tools to build something worth entering.
 - **[Handshake](https://joinhandshake.com)** - Free campus recruiting platform connecting students to part-time jobs and internships ![free](https://img.shields.io/badge/free-2489CA?style=flat-square).
 - **[Internshala](https://internshala.com)** - India's leading internship and part-time job platform for students ![free](https://img.shields.io/badge/free-2489CA?style=flat-square).
 - **[Job Bank](https://www.jobbank.gc.ca/youth)** - Government of Canada's free youth job board for part-time work and apprenticeships ![free](https://img.shields.io/badge/free-2489CA?style=flat-square).
+- **[Jobs Every Hour](https://jobseveryhour.com/jobs-for-16-year-olds/)** - Find first jobs that hire at 16, from employers' careers pages ![free](https://img.shields.io/badge/free-2489CA?style=flat-square).
 - **[JobStreet](https://www.jobstreet.com/)** - Leading Southeast Asian job board with part-time and internship listings for students ![free](https://img.shields.io/badge/free-2489CA?style=flat-square).
 - **[Milkround](https://www.milkround.com)** - UK student and graduate job board for part-time work, internships, and schemes ![free](https://img.shields.io/badge/free-2489CA?style=flat-square).
 - **[National Careers Service](https://nationalcareers.service.gov.uk/)** - The UK government's free careers advice, job profiles, and CV tools ![free](https://img.shields.io/badge/free-2489CA?style=flat-square).
