@@ -89,7 +89,7 @@ Legitimate free or discounted access students often miss, verify with a school e
 - **[NoteGoblin](https://notegoblin-app.vercel.app)** - Turn your own notes or lecture recordings into flashcards and quizzes ![freemium](https://img.shields.io/badge/freemium-F5A623?style=flat-square).
 - **[Notion for Education](https://www.notion.com/product/notion-for-education)** - Notion's paid plan free for students with a school email ![free](https://img.shields.io/badge/free-2489CA?style=flat-square).
 - **[Proton for Students](https://proton.me/student)** - Discounted Proton VPN, Mail, and Drive for verified students ![paid](https://img.shields.io/badge/paid-D33833?style=flat-square).
-- **[PurposeGate](https://purposegate.com)** - Pause before distracting iPhone apps, half-price first year for students ![freemium](https://img.shields.io/badge/freemium-F5A623?style=flat-square).
+- **[PurposeGate](https://purposegate.com)** - Pause before distracting iPhone apps ![freemium](https://img.shields.io/badge/freemium-F5A623?style=flat-square).
 - **[Rakuten Gakuwari](https://event.rakuten.co.jp/young/)** - Free Japanese shopping and entertainment discount program for students aged 15-25 ![free](https://img.shields.io/badge/free-2489CA?style=flat-square).
 - **[Spotify Premium Student](https://www.spotify.com/student/)** - Discounted ad-free music streaming for verified students ![paid](https://img.shields.io/badge/paid-D33833?style=flat-square).
 - **[Student Beans](https://www.studentbeans.com)** - Verifies student status for discounts across fashion, food, and tech brands worldwide ![free](https://img.shields.io/badge/free-2489CA?style=flat-square).
