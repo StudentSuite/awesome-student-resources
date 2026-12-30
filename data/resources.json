@@ -3166,6 +3166,18 @@
     "subsection": null
   },
   {
+    "name": "thesis-statistics-validation-suite",
+    "url": "https://github.com/MUHAMMAD-JI/thesis-statistics-validation-suite",
+    "description": "Check thesis statistics results against 375 Python benchmark values",
+    "pricing": "free",
+    "tags": [
+      "FOSS",
+      "free"
+    ],
+    "section": "Helpful Repositories",
+    "subsection": null
+  },
+  {
     "name": "Ask a Manager",
     "url": "https://www.askamanager.org",
     "description": "Get plain-spoken answers to real workplace and career questions",
