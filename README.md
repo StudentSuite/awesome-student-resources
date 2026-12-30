@@ -11,7 +11,7 @@ A curated list of the best software, tools, textbooks, channels, and resources f
 
 [![License: MIT](https://img.shields.io/badge/License-MIT-yellow.svg)](LICENSE)
 [![PRs Welcome](https://img.shields.io/badge/PRs-welcome-brightgreen.svg)](CONTRIBUTING.md)
-![Resources](https://img.shields.io/badge/resources-397-blue)
+![Resources](https://img.shields.io/badge/resources-398-blue)
 ![Sections](https://img.shields.io/badge/sections-14-purple)
 [![Changelog](https://img.shields.io/badge/changelog-v2.0.0-lightgrey.svg)](CHANGELOG.md)
 
@@ -35,7 +35,7 @@ This list covers life around school: discounts, money, career prep, and wellbein
 | :-: | --- | :-: |
 | <span role="img" aria-label="Student Discounts &amp; Free Access icon">🎓</span> | [Student Discounts & Free Access](#student-discounts--free-access) | 36 |
 | <span role="img" aria-label="Scholarships &amp; Financial Aid icon">💰</span> | [Scholarships & Financial Aid](#scholarships--financial-aid) | 24 |
-| <span role="img" aria-label="Financial Literacy &amp; Money Management icon">💵</span> | [Financial Literacy & Money Management](#financial-literacy--money-management) | 20 |
+| <span role="img" aria-label="Financial Literacy &amp; Money Management icon">💵</span> | [Financial Literacy & Money Management](#financial-literacy--money-management) | 21 |
 | <span role="img" aria-label="University &amp; Career Prep icon">🎯</span> | [University & Career Prep](#university--career-prep) | 94 |
 | <span role="img" aria-label="Vocational &amp; Alternative Paths icon">🔧</span> | [Vocational & Alternative Paths](#vocational--alternative-paths) | 18 |
 | <span role="img" aria-label="Debate &amp; Public Speaking icon">🎤</span> | [Debate & Public Speaking](#debate--public-speaking) | 21 |
@@ -149,7 +149,8 @@ Budgeting, credit, and banking basics for the money you already have.
 - **[Consumer Financial Protection Bureau](https://www.consumerfinance.gov/paying-for-college/repay-student-debt/)** - US government's free guide to federal and private student loan repayment ![free](https://img.shields.io/badge/free-2489CA?style=flat-square).
 - **[Credit Karma](https://www.creditkarma.com)** - Free credit score monitoring and personalized financial guidance ![free](https://img.shields.io/badge/free-2489CA?style=flat-square).
 - **[Egyptian Banking Institute Financial Literacy Hub](https://ebi.gov.eg/financial-literacy-hub/)** - Take self-paced Arabic money courses from Egypt's central bank institute ![free](https://img.shields.io/badge/free-2489CA?style=flat-square).
-- **[Financial Consumer Agency of Canada](https://www.canada.ca/en/financial-consumer-agency.html)** - The Canadian government's official financial literacy and money-management hub ![free](https://img.shields.io/badge/free-2489CA?style=flat-square).
+- **[Elegant Life Calculators](https://elegantlifeguides.com/calculators/)** - Work out discounts, split costs and percentages with free calculators, no signup. ![free](https://img.shields.io/badge/free-brightgreen)
+-  **[Financial Consumer Agency of Canada](https://www.canada.ca/en/financial-consumer-agency.html)** - The Canadian government's official financial literacy and money-management hub ![free](https://img.shields.io/badge/free-2489CA?style=flat-square).
 - **[HowTheMarketWorks](https://www.howthemarketworks.com)** - Practice investing with virtual money in a free stock market game ![free](https://img.shields.io/badge/free-2489CA?style=flat-square).
 - **[Investopedia](https://www.investopedia.com)** - Free glossary, articles, and guides covering every personal-finance and investing basic ![free](https://img.shields.io/badge/free-2489CA?style=flat-square).
 - **[IRS Publication 970](https://www.irs.gov/publications/p970)** - IRS guide to education credits, deductions, and student loan interest ![free](https://img.shields.io/badge/free-2489CA?style=flat-square).
