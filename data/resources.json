@@ -209,6 +209,17 @@
     "subsection": null
   },
   {
+    "name": "JSONLocal Everyday",
+    "url": "https://jsonlocal.com/everyday-tools",
+    "description": "Resize images, create PDFs from photos, calculate study targets locally",
+    "pricing": "free",
+    "tags": [
+      "free"
+    ],
+    "section": "Student Discounts & Free Access",
+    "subsection": null
+  },
+  {
     "name": "Kilobat Pro for Students",
     "url": "https://kilobat.app/students",
     "description": "Diagnose Mac networks with renewable annual Pro on two Macs",
@@ -290,6 +301,17 @@
     "name": "Notion for Education",
     "url": "https://www.notion.com/product/notion-for-education",
     "description": "Notion's paid plan free for students with a school email",
+    "pricing": "free",
+    "tags": [
+      "free"
+    ],
+    "section": "Student Discounts & Free Access",
+    "subsection": null
+  },
+  {
+    "name": "PodMemory",
+    "url": "https://podmemory.agentspore.com/",
+    "description": "Review flashcards with spaced repetition or export decks to Anki",
     "pricing": "free",
     "tags": [
       "free"
@@ -584,17 +606,6 @@
     "subsection": null
   },
   {
-    "name": "Scholarship Luach",
-    "url": "https://chumzygood.github.io/jewish-scholarships/",
-    "description": "Lists Jewish scholarships by upcoming deadline",
-    "pricing": "free",
-    "tags": [
-      "free"
-    ],
-    "section": "Scholarships & Financial Aid",
-    "subsection": null
-  },
-  {
     "name": "Scholarships.com",
     "url": "https://www.scholarships.com",
     "description": "Free, vetted search across millions of scholarships and grants",
@@ -618,18 +629,6 @@
   },
   {
     "name": "Student Awards",
-  {
-    "url": "https://chumzygood.github.io/jewish-scholarships/",
-    "description": "Lists Jewish scholarships by upcoming deadline",
-    "pricing": "free",
-    "tags": [
-      "free"
-    ],
-    "section": "Scholarships & Financial Aid",
-    "subsection": null
-  },
-
-
     "url": "https://studentawards.com",
     "description": "Searchable database of Canadian scholarships, browsable by province",
     "pricing": "free",
@@ -893,6 +892,17 @@
     "subsection": null
   },
   {
+    "name": "Tradicted",
+    "url": "https://www.tradicted.com/tools/day-trading-simulator/",
+    "description": "Practice trading charts with virtual money, no account needed",
+    "pricing": "free",
+    "tags": [
+      "free"
+    ],
+    "section": "Financial Literacy & Money Management",
+    "subsection": null
+  },
+  {
     "name": "YNAB",
     "url": "https://www.ynab.com",
     "description": "Budgeting app with a free year-long trial for verified students",
@@ -1083,6 +1093,17 @@
     "name": "JobStreet Career Advice",
     "url": "https://my.jobstreet.com/career-advice",
     "description": "Use resume templates and a practice interview tool for Southeast Asia",
+    "pricing": "free",
+    "tags": [
+      "free"
+    ],
+    "section": "University & Career Prep",
+    "subsection": "Applications & Resumes"
+  },
+  {
+    "name": "Knwdle",
+    "url": "https://knwdle.com/colleges",
+    "description": "Compare colleges in India and the US, no signup",
     "pricing": "free",
     "tags": [
       "free"
@@ -1759,6 +1780,17 @@
     "name": "Türkiye Scholarships",
     "url": "https://www.turkiyeburslari.gov.tr/page/education-in-turkey-2",
     "description": "Turkey's official full scholarship and student exchange program for international students",
+    "pricing": "free",
+    "tags": [
+      "free"
+    ],
+    "section": "University & Career Prep",
+    "subsection": "Gap Year & Study Abroad"
+  },
+  {
+    "name": "Uniacross",
+    "url": "https://uniacross.com",
+    "description": "Compare university deadlines, entry rules and costs in 13 countries",
     "pricing": "free",
     "tags": [
       "free"
@@ -2834,6 +2866,18 @@
     "subsection": null
   },
   {
+    "name": "ModernBlog",
+    "url": "https://xjtlumedia.github.io/Modernblog/",
+    "description": "Turn readings and PDFs into self-check quizzes",
+    "pricing": "free",
+    "tags": [
+      "FOSS",
+      "free"
+    ],
+    "section": "FOSS Picks",
+    "subsection": null
+  },
+  {
     "name": "MuseScore Studio",
     "url": "https://musescore.org",
     "description": "Write, play back and print sheet music",
@@ -3698,6 +3742,17 @@
     "name": "Feynman Technique",
     "url": "https://fs.blog/feynman-technique/",
     "description": "Learn any topic by explaining it in simple terms",
+    "pricing": "free",
+    "tags": [
+      "free"
+    ],
+    "section": "Guides & How-Tos",
+    "subsection": null
+  },
+  {
+    "name": "FSRS Desired Retention Simulator",
+    "url": "https://conspecto.org/blog/fsrs-desired-retention",
+    "description": "See how your recall target changes your review load",
     "pricing": "free",
     "tags": [
       "free"
