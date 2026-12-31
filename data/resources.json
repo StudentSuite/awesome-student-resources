@@ -618,6 +618,18 @@
   },
   {
     "name": "Student Awards",
+  {
+    "url": "https://chumzygood.github.io/jewish-scholarships/",
+    "description": "Lists Jewish scholarships by upcoming deadline",
+    "pricing": "free",
+    "tags": [
+      "free"
+    ],
+    "section": "Scholarships & Financial Aid",
+    "subsection": null
+  },
+
+
     "url": "https://studentawards.com",
     "description": "Searchable database of Canadian scholarships, browsable by province",
     "pricing": "free",
