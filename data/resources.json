@@ -209,6 +209,17 @@
     "subsection": null
   },
   {
+    "name": "JSONLocal Everyday",
+    "url": "https://jsonlocal.com/everyday-tools",
+    "description": "Resize images, create PDFs from photos, calculate study targets locally",
+    "pricing": "free",
+    "tags": [
+      "free"
+    ],
+    "section": "Student Discounts & Free Access",
+    "subsection": null
+  },
+  {
     "name": "Kilobat Pro for Students",
     "url": "https://kilobat.app/students",
     "description": "Diagnose Mac networks with renewable annual Pro on two Macs",
