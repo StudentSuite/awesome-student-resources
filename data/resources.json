@@ -870,6 +870,17 @@
     "subsection": null
   },
   {
+    "name": "Tradicted",
+    "url": "https://www.tradicted.com/tools/day-trading-simulator/",
+    "description": "Practice trading charts with virtual money, no account needed",
+    "pricing": "free",
+    "tags": [
+      "free"
+    ],
+    "section": "Financial Literacy & Money Management",
+    "subsection": null
+  },
+  {
     "name": "YNAB",
     "url": "https://www.ynab.com",
     "description": "Budgeting app with a free year-long trial for verified students",
