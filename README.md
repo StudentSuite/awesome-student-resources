@@ -10,7 +10,7 @@
 A curated list of the best software, tools, textbooks, channels, and resources for students.
 
 [![License: MIT](https://img.shields.io/badge/License-MIT-yellow.svg)](LICENSE)
-[![PRs Welcome](https://img.shields.io/badge/PRs Welcome-brightgreen.svg)](CONTRIBUTING.md)
+[![PRs Welcome](https://img.shields.io/badge/PRs%20Welcome-brightgreen.svg)](CONTRIBUTING.md)
 ![Resources](https://img.shields.io/badge/resources-402-blue)
 ![Sections](https://img.shields.io/badge/sections-14-purple)
 [![Changelog](https://img.shields.io/badge/changelog-v2.0.0-lightgrey.svg)](CHANGELOG.md)
