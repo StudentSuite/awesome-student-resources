@@ -1832,6 +1832,17 @@
     "subsection": "Part-Time & Student Jobs"
   },
   {
+    "name": "BellAveGo",
+    "url": "https://www.bellavego.com/internships",
+    "description": "Find US finance, law and real estate internships by class year",
+    "pricing": "free",
+    "tags": [
+      "free"
+    ],
+    "section": "University & Career Prep",
+    "subsection": "Part-Time & Student Jobs"
+  },
+  {
     "name": "Computrabajo",
     "url": "https://www.computrabajo.com/",
     "description": "Latin America's largest job board, covering part-time work across 19 countries",
