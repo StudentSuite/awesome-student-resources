@@ -33,7 +33,7 @@ This list covers life around school: discounts, money, career prep, and wellbein
 
 | Icon | Section | Resources |
 | :-: | --- | :-: |
-| <span role="img" aria-label="Student Discounts &amp; Free Access icon">🎓</span> | [Student Discounts & Free Access](#student-discounts--free-access) | 39 |
+| <span role="img" aria-label="Student Discounts &amp; Free Access icon">🎓</span> | [Student Discounts & Free Access](#student-discounts--free-access) | 40 |
 | <span role="img" aria-label="Scholarships &amp; Financial Aid icon">💰</span> | [Scholarships & Financial Aid](#scholarships--financial-aid) | 24 |
 | <span role="img" aria-label="Financial Literacy &amp; Money Management icon">💵</span> | [Financial Literacy & Money Management](#financial-literacy--money-management) | 21 |
 | <span role="img" aria-label="University &amp; Career Prep icon">🎯</span> | [University & Career Prep](#university--career-prep) | 96 |
@@ -87,6 +87,7 @@ Legitimate free or discounted access students often miss, verify with a school e
 - **[MHexplorer](https://www.malaysiaairlines.com/my/en/other-offerings/mhexplorer.html)** - Malaysia Airlines fare discounts and extra baggage for ages 13 to 26 ![free](https://img.shields.io/badge/free-2489CA?style=flat-square).
 - **[Microsoft 365 Education](https://www.microsoft.com/en-us/education/products/office)** - Free Word, Excel, PowerPoint, and Teams with a school email ![free](https://img.shields.io/badge/free-2489CA?style=flat-square).
 - **[Nail Excel Pro for Students](https://nailexcel.com/free-excel-course-for-students)** - Practice Excel and accounting free with a school email ![free](https://img.shields.io/badge/free-2489CA?style=flat-square).
+- **[Nexalys Education](https://nexalys.app/en/education/)** - Practice Excel with courses and exercises in an online workbook ![free](https://img.shields.io/badge/free-2489CA?style=flat-square).
 - **[NoteGoblin](https://notegoblin-app.vercel.app)** - Turn your own notes or lecture recordings into flashcards and quizzes ![freemium](https://img.shields.io/badge/freemium-F5A623?style=flat-square).
 - **[Notion for Education](https://www.notion.com/product/notion-for-education)** - Notion's paid plan free for students with a school email ![free](https://img.shields.io/badge/free-2489CA?style=flat-square).
 - **[PodMemory](https://podmemory.agentspore.com/)** - Review flashcards with spaced repetition or export decks to Anki ![free](https://img.shields.io/badge/free-2489CA?style=flat-square).
