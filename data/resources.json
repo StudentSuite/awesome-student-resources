@@ -287,6 +287,17 @@
     "subsection": null
   },
   {
+    "name": "Nexalys Education",
+    "url": "https://nexalys.app/en/education/",
+    "description": "Practice Excel with courses and exercises in an online workbook",
+    "pricing": "free",
+    "tags": [
+      "free"
+    ],
+    "section": "Student Discounts & Free Access",
+    "subsection": null
+  },
+  {
     "name": "NoteGoblin",
     "url": "https://notegoblin-app.vercel.app",
     "description": "Turn your own notes or lecture recordings into flashcards and quizzes",
@@ -2253,6 +2264,17 @@
     "name": "Canadian Student Debating Federation",
     "url": "https://csdf-fcde.ca/",
     "description": "Canada's national high school debate federation, seminars, and championships",
+    "pricing": "free",
+    "tags": [
+      "free"
+    ],
+    "section": "Debate & Public Speaking",
+    "subsection": null
+  },
+  {
+    "name": "English Flow Filler Word Counter",
+    "url": "https://englishflowofficial.github.io/tools/filler-word-counter.html",
+    "description": "Count filler words while practising speeches, no sign-up",
     "pricing": "free",
     "tags": [
       "free"
