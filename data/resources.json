@@ -276,6 +276,17 @@
     "subsection": null
   },
   {
+    "name": "Motionmart",
+    "url": "https://motionmart.store/pricing?promo=STUDENT50",
+    "description": "App and website UI code, half price first month for students",
+    "pricing": "freemium",
+    "tags": [
+      "freemium"
+    ],
+    "section": "Student Discounts & Free Access",
+    "subsection": null
+  },
+  {
     "name": "Nail Excel Pro for Students",
     "url": "https://nailexcel.com/free-excel-course-for-students",
     "description": "Practice Excel and accounting free with a school email",
