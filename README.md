@@ -11,7 +11,7 @@ A curated list of the best software, tools, textbooks, channels, and resources f
 
 [![License: MIT](https://img.shields.io/badge/License-MIT-yellow.svg)](LICENSE)
 [![PRs Welcome](https://img.shields.io/badge/PRs-welcome-brightgreen.svg)](CONTRIBUTING.md)
-![Resources](https://img.shields.io/badge/resources-407-blue)
+![Resources](https://img.shields.io/badge/resources-408-blue)
 ![Sections](https://img.shields.io/badge/sections-14-purple)
 [![Changelog](https://img.shields.io/badge/changelog-v2.0.0-lightgrey.svg)](CHANGELOG.md)
 
@@ -45,7 +45,7 @@ This list covers life around school: discounts, money, career prep, and wellbein
 | <span role="img" aria-label="Books We Trust icon">📖</span> | [Books We Trust](#books-we-trust) | 21 |
 | <span role="img" aria-label="Blogs, Newsletters &amp; Podcasts icon">🎧</span> | [Blogs, Newsletters & Podcasts](#blogs-newsletters--podcasts) | 20 |
 | <span role="img" aria-label="Guides &amp; How-Tos icon">💡</span> | [Guides & How-Tos](#guides--how-tos) | 21 |
-| <span role="img" aria-label="Mental Health &amp; Wellbeing icon">🧘</span> | [Mental Health & Wellbeing](#mental-health--wellbeing) | 24 |
+| <span role="img" aria-label="Mental Health &amp; Wellbeing icon">🧘</span> | [Mental Health & Wellbeing](#mental-health--wellbeing) | 25 |
 | <span role="img" aria-label="Communities icon">👥</span> | [Communities](#communities) | 27 |
 
 [More from StudentSuite](#more-from-studentsuite) &middot; [Sister lists](#sister-lists) &middot; [A Note on Links](#a-note-on-links) &middot; [Quality Standards](#quality-standards) &middot; [Contributing](#contributing) &middot; [Contributors](#contributors) &middot; [License](#license)
@@ -603,6 +603,7 @@ Free, reputable support for stress, burnout, and everything school doesn't teach
 - **[Headspace](https://www.headspace.com)** - Guided meditation and sleep, with a discounted student plan ![paid](https://img.shields.io/badge/paid-D33833?style=flat-square).
 - **[Into the Light Indonesia](https://www.intothelightid.org/)** - Indonesian youth community for suicide prevention and mental health education ![free](https://img.shields.io/badge/free-2489CA?style=flat-square).
 - **[JED Foundation](https://jedfoundation.org)** - Nonprofit resources on managing finals-week and exam-period burnout ![free](https://img.shields.io/badge/free-2489CA?style=flat-square).
+- **[Jijnasu](https://jijnasu.co)** - Free guided and silent meditations, with no account needed ![free](https://img.shields.io/badge/free-2489CA?style=flat-square).
 - **[NAMI HelpLine](https://www.nami.org/nami-helpline/)** - Free, nationwide peer support and resource referrals for mental health conditions ![free](https://img.shields.io/badge/free-2489CA?style=flat-square).
 - **[NHS Every Mind Matters](https://www.nhs.uk/every-mind-matters/)** - Free official guidance on stress, anxiety, and sleep ![free](https://img.shields.io/badge/free-2489CA?style=flat-square).
 - **[Nightline Europe](https://nightlines.eu/europe/)** - Network of student-run anonymous listening services across Europe ![free](https://img.shields.io/badge/free-2489CA?style=flat-square).
