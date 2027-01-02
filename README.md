@@ -11,7 +11,7 @@ A curated list of the best software, tools, textbooks, channels, and resources f
 
 [![License: MIT](https://img.shields.io/badge/License-MIT-yellow.svg)](LICENSE)
 [![PRs Welcome](https://img.shields.io/badge/PRs-welcome-brightgreen.svg)](CONTRIBUTING.md)
-![Resources](https://img.shields.io/badge/resources-398-blue)
+![Resources](https://img.shields.io/badge/resources-407-blue)
 ![Sections](https://img.shields.io/badge/sections-14-purple)
 [![Changelog](https://img.shields.io/badge/changelog-v2.0.0-lightgrey.svg)](CHANGELOG.md)
 
@@ -33,13 +33,13 @@ This list covers life around school: discounts, money, career prep, and wellbein
 
 | Icon | Section | Resources |
 | :-: | --- | :-: |
-| <span role="img" aria-label="Student Discounts &amp; Free Access icon">🎓</span> | [Student Discounts & Free Access](#student-discounts--free-access) | 36 |
+| <span role="img" aria-label="Student Discounts &amp; Free Access icon">🎓</span> | [Student Discounts & Free Access](#student-discounts--free-access) | 40 |
 | <span role="img" aria-label="Scholarships &amp; Financial Aid icon">💰</span> | [Scholarships & Financial Aid](#scholarships--financial-aid) | 24 |
-| <span role="img" aria-label="Financial Literacy &amp; Money Management icon">💵</span> | [Financial Literacy & Money Management](#financial-literacy--money-management) | 20 |
-| <span role="img" aria-label="University &amp; Career Prep icon">🎯</span> | [University & Career Prep](#university--career-prep) | 94 |
+| <span role="img" aria-label="Financial Literacy &amp; Money Management icon">💵</span> | [Financial Literacy & Money Management](#financial-literacy--money-management) | 21 |
+| <span role="img" aria-label="University &amp; Career Prep icon">🎯</span> | [University & Career Prep](#university--career-prep) | 97 |
 | <span role="img" aria-label="Vocational &amp; Alternative Paths icon">🔧</span> | [Vocational & Alternative Paths](#vocational--alternative-paths) | 18 |
-| <span role="img" aria-label="Debate &amp; Public Speaking icon">🎤</span> | [Debate & Public Speaking](#debate--public-speaking) | 21 |
-| <span role="img" aria-label="Homeschooling icon">🏠</span> | [Homeschooling](#homeschooling) | 18 |
+| <span role="img" aria-label="Debate &amp; Public Speaking icon">🎤</span> | [Debate & Public Speaking](#debate--public-speaking) | 22 |
+| <span role="img" aria-label="Homeschooling icon">🏠</span> | [Homeschooling](#homeschooling) | 19 |
 | <span role="img" aria-label="FOSS Picks icon">🔓</span> | [FOSS Picks](#foss-picks) | 36 |
 | <span role="img" aria-label="Helpful Repositories icon">📦</span> | [Helpful Repositories](#helpful-repositories) | 17 |
 | <span role="img" aria-label="Books We Trust icon">📖</span> | [Books We Trust](#books-we-trust) | 21 |
@@ -80,16 +80,20 @@ Legitimate free or discounted access students often miss, verify with a school e
 - **[Grammarly for Education](https://www.grammarly.com/edu)** - AI writing assistant free for verified students and schools ![freemium](https://img.shields.io/badge/freemium-F5A623?style=flat-square).
 - **[ISIC](https://www.isic.org)** - Global student ID unlocking transit, travel, and retail discounts ![paid](https://img.shields.io/badge/paid-D33833?style=flat-square).
 - **[JetBrains for Students](https://www.jetbrains.com/academy/student-pack/)** - All JetBrains IDEs free for students with a school email ![free](https://img.shields.io/badge/free-2489CA?style=flat-square).
+- **[JSONLocal Everyday](https://jsonlocal.com/everyday-tools)** - Resize images, create PDFs from photos, calculate study targets locally ![free](https://img.shields.io/badge/free-2489CA?style=flat-square).
 - **[Kilobat Pro for Students](https://kilobat.app/students)** - Diagnose Mac networks with renewable annual Pro on two Macs ![free](https://img.shields.io/badge/free-2489CA?style=flat-square).
 - **[LanguageTool](https://languagetool.org)** - Open-source grammar and spell checker with a free tier ![FOSS](https://img.shields.io/badge/FOSS-3DA639?style=flat-square) ![freemium](https://img.shields.io/badge/freemium-F5A623?style=flat-square).
 - **[Liite](https://liite.co/education)** - Build a portfolio or club site with 60% off for students ![freemium](https://img.shields.io/badge/freemium-F5A623?style=flat-square).
 - **[MHexplorer](https://www.malaysiaairlines.com/my/en/other-offerings/mhexplorer.html)** - Malaysia Airlines fare discounts and extra baggage for ages 13 to 26 ![free](https://img.shields.io/badge/free-2489CA?style=flat-square).
 - **[Microsoft 365 Education](https://www.microsoft.com/en-us/education/products/office)** - Free Word, Excel, PowerPoint, and Teams with a school email ![free](https://img.shields.io/badge/free-2489CA?style=flat-square).
 - **[Nail Excel Pro for Students](https://nailexcel.com/free-excel-course-for-students)** - Practice Excel and accounting free with a school email ![free](https://img.shields.io/badge/free-2489CA?style=flat-square).
+- **[Nexalys Education](https://nexalys.app/en/education/)** - Practice Excel with courses and exercises in an online workbook ![free](https://img.shields.io/badge/free-2489CA?style=flat-square).
 - **[NoteGoblin](https://notegoblin-app.vercel.app)** - Turn your own notes or lecture recordings into flashcards and quizzes ![freemium](https://img.shields.io/badge/freemium-F5A623?style=flat-square).
 - **[Notion for Education](https://www.notion.com/product/notion-for-education)** - Notion's paid plan free for students with a school email ![free](https://img.shields.io/badge/free-2489CA?style=flat-square).
+- **[PodMemory](https://podmemory.agentspore.com/)** - Review flashcards with spaced repetition or export decks to Anki ![free](https://img.shields.io/badge/free-2489CA?style=flat-square).
 - **[Proton for Students](https://proton.me/student)** - Discounted Proton VPN, Mail, and Drive for verified students ![paid](https://img.shields.io/badge/paid-D33833?style=flat-square).
 - **[Rakuten Gakuwari](https://event.rakuten.co.jp/young/)** - Free Japanese shopping and entertainment discount program for students aged 15-25 ![free](https://img.shields.io/badge/free-2489CA?style=flat-square).
+- **[SmartEdgeTools](https://smartedgetools.com/)** - Ad supported free grade GPA percentage calculators, no signup ![free](https://img.shields.io/badge/free-2489CA?style=flat-square).
 - **[Spotify Premium Student](https://www.spotify.com/student/)** - Discounted ad-free music streaming for verified students ![paid](https://img.shields.io/badge/paid-D33833?style=flat-square).
 - **[Student Beans](https://www.studentbeans.com)** - Verifies student status for discounts across fashion, food, and tech brands worldwide ![free](https://img.shields.io/badge/free-2489CA?style=flat-square).
 - **[StudentCard](https://www.studentcard.co.nz)** - New Zealand's student discount card for retail, food, and travel ![paid](https://img.shields.io/badge/paid-D33833?style=flat-square).
@@ -164,6 +168,7 @@ Budgeting, credit, and banking basics for the money you already have.
 - **[Practical Money Skills](https://www.practicalmoneyskills.com)** - Visa's free global financial literacy program and resources ![free](https://img.shields.io/badge/free-2489CA?style=flat-square).
 - **[Shiruporuto](https://www.shiruporuto.jp/e/)** - Japan's neutral public information service on finance and money ![free](https://img.shields.io/badge/free-2489CA?style=flat-square).
 - **[Sorted](https://sorted.org.nz)** - New Zealand's free, government-backed personal finance guidance and tools ![free](https://img.shields.io/badge/free-2489CA?style=flat-square).
+- **[Tradicted](https://www.tradicted.com/tools/day-trading-simulator/)** - Practice trading charts with virtual money, no account needed ![free](https://img.shields.io/badge/free-2489CA?style=flat-square).
 - **[YNAB](https://www.ynab.com)** - Budgeting app with a free year-long trial for verified students ![freemium](https://img.shields.io/badge/freemium-F5A623?style=flat-square).
 
 </details>
@@ -196,6 +201,7 @@ What comes after exams: applications, resumes, interviews, and time away from th
 - **[IB Doctor University Requirements](https://ibdoctor.co.uk/universities)** - Look up IB requirements at 111 UK, German, Austrian and Swiss universities ![free](https://img.shields.io/badge/free-2489CA?style=flat-square).
 - **[JobEmerge](https://www.jobemerge.work)** - Check job fit and translate resumes into 19 languages ![freemium](https://img.shields.io/badge/freemium-F5A623?style=flat-square).
 - **[JobStreet Career Advice](https://my.jobstreet.com/career-advice)** - Use resume templates and a practice interview tool for Southeast Asia ![free](https://img.shields.io/badge/free-2489CA?style=flat-square).
+- **[Knwdle](https://knwdle.com/colleges)** - Compare colleges in India and the US, no signup ![free](https://img.shields.io/badge/free-2489CA?style=flat-square).
 - **[MonoEd CV Maker](https://cv-maker.monoed.africa/)** - AI-assisted CV builder for scholarship and job applications across Africa ![freemium](https://img.shields.io/badge/freemium-F5A623?style=flat-square).
 - **[Novoresume](https://novoresume.com)** - Free, ATS-friendly resume builder with student-focused templates ![freemium](https://img.shields.io/badge/freemium-F5A623?style=flat-square).
 - **[Nyrion](https://nyrion.ai)** - Practice AI-assisted coding interviews on staged, multi-file problems ![paid](https://img.shields.io/badge/paid-D33833?style=flat-square).
@@ -275,6 +281,7 @@ Hackathons, competitions, and the tools to build something worth entering.
 - **[SWAP Working Holidays](https://swap.ca)** - Canada's nonprofit work-and-travel program for gap-year and study/work abroad placements ![paid](https://img.shields.io/badge/paid-D33833?style=flat-square).
 - **[Turing Scheme](https://www.gov.uk/guidance/turing-scheme-apply-for-funding-for-international-placements)** - The UK government's official study and work abroad funding scheme guidance ![free](https://img.shields.io/badge/free-2489CA?style=flat-square).
 - **[Türkiye Scholarships](https://www.turkiyeburslari.gov.tr/page/education-in-turkey-2)** - Turkey's official full scholarship and student exchange program for international students ![free](https://img.shields.io/badge/free-2489CA?style=flat-square).
+- **[Uniacross](https://uniacross.com)** - Compare university deadlines, entry rules and costs in 13 countries ![free](https://img.shields.io/badge/free-2489CA?style=flat-square).
 
 </details>
 
@@ -285,6 +292,7 @@ Hackathons, competitions, and the tools to build something worth entering.
 
 - **[AfterSchoolAfrica](https://www.afterschoolafrica.com)** - Scholarships, internships, and jobs for African students, updated daily ![free](https://img.shields.io/badge/free-2489CA?style=flat-square).
 - **[Bayt](https://www.bayt.com)** - Find jobs and internships across the Middle East and Gulf ![free](https://img.shields.io/badge/free-2489CA?style=flat-square).
+- **[BellAveGo](https://www.bellavego.com/internships)** - Find US finance, law and real estate internships by class year ![free](https://img.shields.io/badge/free-2489CA?style=flat-square).
 - **[Computrabajo](https://www.computrabajo.com/)** - Latin America's largest job board, covering part-time work across 19 countries ![free](https://img.shields.io/badge/free-2489CA?style=flat-square).
 - **[CookLLM](https://cookllm.com/en/jobs/match)** - AI jobs that fit your resume, by email ![paid](https://img.shields.io/badge/paid-D33833?style=flat-square).
 - **[Handshake](https://joinhandshake.com)** - Free campus recruiting platform connecting students to part-time jobs and internships ![free](https://img.shields.io/badge/free-2489CA?style=flat-square).
@@ -347,6 +355,7 @@ Argumentation, Model UN, and speaking skills that carry into essays and intervie
 - **[Australian Debating Federation](https://debating.org.au/)** - Australia's peak body for school debating and the national championships ![free](https://img.shields.io/badge/free-2489CA?style=flat-square).
 - **[Best Delegate](https://bestdelegate.com)** - Free Model UN guides, cheat sheets, and training resources ![freemium](https://img.shields.io/badge/freemium-F5A623?style=flat-square).
 - **[Canadian Student Debating Federation](https://csdf-fcde.ca/)** - Canada's national high school debate federation, seminars, and championships ![free](https://img.shields.io/badge/free-2489CA?style=flat-square).
+- **[English Flow Filler Word Counter](https://englishflowofficial.github.io/tools/filler-word-counter.html)** - Count filler words while practising speeches, no sign-up ![free](https://img.shields.io/badge/free-2489CA?style=flat-square).
 - **[English-Speaking Union](https://www.esu.org)** - International nonprofit promoting debate, public speaking, and language skills ![free](https://img.shields.io/badge/free-2489CA?style=flat-square).
 - **[Global Classrooms](https://www.unanca.org/our-work/programs/global-classrooms)** - UNA-NCA's Model UN curriculum and conferences for grades 5-12, including middle school ![free](https://img.shields.io/badge/free-2489CA?style=flat-square).
 - **[How to Ace the Impromptu Speech](https://sixminutes.dlugan.com/how-to-impromptu-speech/)** - Free framework-based guide to structuring impromptu and extemporaneous speeches ![free](https://img.shields.io/badge/free-2489CA?style=flat-square).
@@ -376,6 +385,7 @@ Curriculum, planning, record-keeping, and the logistics of learning at home.
 
 - **[Ambleside Online](https://amblesideonline.org)** - Free, complete Charlotte Mason curriculum with book lists and schedules ![free](https://img.shields.io/badge/free-2489CA?style=flat-square).
 - **[ANED](https://aned.org.br)** - Brazilian homeschooling association with legal support and family guides ![freemium](https://img.shields.io/badge/freemium-F5A623?style=flat-square).
+- **[BrickBot Study Archive](https://sivochka.com/lego-catalog/en/)** - Browse free PDF building guides for the LEGO WeDo 2.0 robotics set ![free](https://img.shields.io/badge/free-2489CA?style=flat-square).
 - **[DUNEHA](https://duneha.org)** - Free homeschooling community and support association for Dubai and the Northern Emirates ![free](https://img.shields.io/badge/free-2489CA?style=flat-square).
 - **[Easy Peasy All-in-One Homeschool](https://allinonehomeschool.com)** - Free, complete K-12 curriculum you can follow day by day ![free](https://img.shields.io/badge/free-2489CA?style=flat-square).
 - **[Eduscol: L'instruction en famille](https://eduscol.education.gouv.fr/5064/l-instruction-dans-la-famille)** - France's official Ministry of Education guidance on home education authorization ![free](https://img.shields.io/badge/free-2489CA?style=flat-square).

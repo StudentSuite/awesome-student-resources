@@ -209,6 +209,17 @@
     "subsection": null
   },
   {
+    "name": "JSONLocal Everyday",
+    "url": "https://jsonlocal.com/everyday-tools",
+    "description": "Resize images, create PDFs from photos, calculate study targets locally",
+    "pricing": "free",
+    "tags": [
+      "free"
+    ],
+    "section": "Student Discounts & Free Access",
+    "subsection": null
+  },
+  {
     "name": "Kilobat Pro for Students",
     "url": "https://kilobat.app/students",
     "description": "Diagnose Mac networks with renewable annual Pro on two Macs",
@@ -276,6 +287,17 @@
     "subsection": null
   },
   {
+    "name": "Nexalys Education",
+    "url": "https://nexalys.app/en/education/",
+    "description": "Practice Excel with courses and exercises in an online workbook",
+    "pricing": "free",
+    "tags": [
+      "free"
+    ],
+    "section": "Student Discounts & Free Access",
+    "subsection": null
+  },
+  {
     "name": "NoteGoblin",
     "url": "https://notegoblin-app.vercel.app",
     "description": "Turn your own notes or lecture recordings into flashcards and quizzes",
@@ -298,6 +320,17 @@
     "subsection": null
   },
   {
+    "name": "PodMemory",
+    "url": "https://podmemory.agentspore.com/",
+    "description": "Review flashcards with spaced repetition or export decks to Anki",
+    "pricing": "free",
+    "tags": [
+      "free"
+    ],
+    "section": "Student Discounts & Free Access",
+    "subsection": null
+  },
+  {
     "name": "Proton for Students",
     "url": "https://proton.me/student",
     "description": "Discounted Proton VPN, Mail, and Drive for verified students",
@@ -312,6 +345,17 @@
     "name": "Rakuten Gakuwari",
     "url": "https://event.rakuten.co.jp/young/",
     "description": "Free Japanese shopping and entertainment discount program for students aged 15-25",
+    "pricing": "free",
+    "tags": [
+      "free"
+    ],
+    "section": "Student Discounts & Free Access",
+    "subsection": null
+  },
+  {
+    "name": "SmartEdgeTools",
+    "url": "https://smartedgetools.com/",
+    "description": "Ad supported free grade GPA percentage calculators, no signup",
     "pricing": "free",
     "tags": [
       "free"
@@ -870,6 +914,17 @@
     "subsection": null
   },
   {
+    "name": "Tradicted",
+    "url": "https://www.tradicted.com/tools/day-trading-simulator/",
+    "description": "Practice trading charts with virtual money, no account needed",
+    "pricing": "free",
+    "tags": [
+      "free"
+    ],
+    "section": "Financial Literacy & Money Management",
+    "subsection": null
+  },
+  {
     "name": "YNAB",
     "url": "https://www.ynab.com",
     "description": "Budgeting app with a free year-long trial for verified students",
@@ -1060,6 +1115,17 @@
     "name": "JobStreet Career Advice",
     "url": "https://my.jobstreet.com/career-advice",
     "description": "Use resume templates and a practice interview tool for Southeast Asia",
+    "pricing": "free",
+    "tags": [
+      "free"
+    ],
+    "section": "University & Career Prep",
+    "subsection": "Applications & Resumes"
+  },
+  {
+    "name": "Knwdle",
+    "url": "https://knwdle.com/colleges",
+    "description": "Compare colleges in India and the US, no signup",
     "pricing": "free",
     "tags": [
       "free"
@@ -1744,6 +1810,17 @@
     "subsection": "Gap Year & Study Abroad"
   },
   {
+    "name": "Uniacross",
+    "url": "https://uniacross.com",
+    "description": "Compare university deadlines, entry rules and costs in 13 countries",
+    "pricing": "free",
+    "tags": [
+      "free"
+    ],
+    "section": "University & Career Prep",
+    "subsection": "Gap Year & Study Abroad"
+  },
+  {
     "name": "AfterSchoolAfrica",
     "url": "https://www.afterschoolafrica.com",
     "description": "Scholarships, internships, and jobs for African students, updated daily",
@@ -1758,6 +1835,17 @@
     "name": "Bayt",
     "url": "https://www.bayt.com",
     "description": "Find jobs and internships across the Middle East and Gulf",
+    "pricing": "free",
+    "tags": [
+      "free"
+    ],
+    "section": "University & Career Prep",
+    "subsection": "Part-Time & Student Jobs"
+  },
+  {
+    "name": "BellAveGo",
+    "url": "https://www.bellavego.com/internships",
+    "description": "Find US finance, law and real estate internships by class year",
     "pricing": "free",
     "tags": [
       "free"
@@ -2184,6 +2272,17 @@
     "subsection": null
   },
   {
+    "name": "English Flow Filler Word Counter",
+    "url": "https://englishflowofficial.github.io/tools/filler-word-counter.html",
+    "description": "Count filler words while practising speeches, no sign-up",
+    "pricing": "free",
+    "tags": [
+      "free"
+    ],
+    "section": "Debate & Public Speaking",
+    "subsection": null
+  },
+  {
     "name": "English-Speaking Union",
     "url": "https://www.esu.org",
     "description": "International nonprofit promoting debate, public speaking, and language skills",
@@ -2366,6 +2465,17 @@
     "pricing": "freemium",
     "tags": [
       "freemium"
+    ],
+    "section": "Homeschooling",
+    "subsection": null
+  },
+  {
+    "name": "BrickBot Study Archive",
+    "url": "https://sivochka.com/lego-catalog/en/",
+    "description": "Browse free PDF building guides for the LEGO WeDo 2.0 robotics set",
+    "pricing": "free",
+    "tags": [
+      "free"
     ],
     "section": "Homeschooling",
     "subsection": null
